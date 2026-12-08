@@ -1,8 +1,8 @@
 {
   "schema_version": 6,
   "is_demo": false,
-  "attempted_at": "2026-12-08T08:05:31+08:00",
-  "updated_at": "2026-12-08T08:05:31+08:00",
+  "attempted_at": "2026-12-08T18:53:59+08:00",
+  "updated_at": "2026-12-08T18:53:59+08:00",
   "run_status": "partial",
   "sources": [
     {
@@ -10,26 +10,26 @@
       "name": "PTT 省錢板",
       "status": "ok",
       "message": "",
-      "harvested": 31,
+      "harvested": 26,
       "easy": 0,
       "conditional": 1,
-      "candidate": 22,
-      "rejected": 8,
+      "candidate": 18,
+      "rejected": 7,
       "retained": 0,
-      "attempted_at": "2026-12-08T08:05:31+08:00"
+      "attempted_at": "2026-12-08T18:53:59+08:00"
     },
     {
       "key": "ptt_steam",
       "name": "PTT Steam 遊戲情報",
       "status": "ok",
       "message": "",
-      "harvested": 2,
+      "harvested": 3,
       "easy": 0,
       "conditional": 0,
       "candidate": 2,
-      "rejected": 0,
+      "rejected": 1,
       "retained": 0,
-      "attempted_at": "2026-12-08T08:05:31+08:00"
+      "attempted_at": "2026-12-08T18:53:59+08:00"
     },
     {
       "key": "news_radar",
@@ -39,10 +39,10 @@
       "harvested": 36,
       "easy": 0,
       "conditional": 0,
-      "candidate": 28,
-      "rejected": 8,
+      "candidate": 34,
+      "rejected": 2,
       "retained": 0,
-      "attempted_at": "2026-12-08T08:05:31+08:00"
+      "attempted_at": "2026-12-08T18:53:59+08:00"
     },
     {
       "key": "web_discovery",
@@ -55,7 +55,7 @@
       "candidate": 0,
       "rejected": 0,
       "retained": 0,
-      "attempted_at": "2026-12-08T08:05:31+08:00"
+      "attempted_at": "2026-12-08T18:53:59+08:00"
     },
     {
       "key": "mcdonalds",
@@ -68,20 +68,20 @@
       "candidate": 0,
       "rejected": 0,
       "retained": 0,
-      "attempted_at": "2026-12-08T08:05:31+08:00"
+      "attempted_at": "2026-12-08T18:53:59+08:00"
     },
     {
       "key": "kfc",
       "name": "肯德基台灣",
-      "status": "partial",
-      "message": "1 個內頁讀取失敗；未核對項目不列首頁",
+      "status": "ok",
+      "message": "",
       "harvested": 2,
       "easy": 0,
       "conditional": 0,
       "candidate": 0,
       "rejected": 2,
       "retained": 0,
-      "attempted_at": "2026-12-08T08:05:31+08:00"
+      "attempted_at": "2026-12-08T18:53:59+08:00"
     },
     {
       "key": "familymart",
@@ -94,7 +94,7 @@
       "candidate": 0,
       "rejected": 0,
       "retained": 0,
-      "attempted_at": "2026-12-08T08:05:31+08:00"
+      "attempted_at": "2026-12-08T18:53:59+08:00"
     },
     {
       "key": "hilife",
@@ -107,7 +107,7 @@
       "candidate": 0,
       "rejected": 0,
       "retained": 0,
-      "attempted_at": "2026-12-08T08:05:31+08:00"
+      "attempted_at": "2026-12-08T18:53:59+08:00"
     },
     {
       "key": "linepay",
@@ -120,7 +120,7 @@
       "candidate": 0,
       "rejected": 2,
       "retained": 0,
-      "attempted_at": "2026-12-08T08:05:31+08:00"
+      "attempted_at": "2026-12-08T18:53:59+08:00"
     },
     {
       "key": "pchome",
@@ -133,7 +133,7 @@
       "candidate": 0,
       "rejected": 0,
       "retained": 0,
-      "attempted_at": "2026-12-08T08:05:31+08:00"
+      "attempted_at": "2026-12-08T18:53:59+08:00"
     },
     {
       "key": "yahoo",
@@ -143,10 +143,10 @@
       "harvested": 24,
       "easy": 0,
       "conditional": 0,
-      "candidate": 14,
-      "rejected": 10,
+      "candidate": 6,
+      "rejected": 16,
       "retained": 0,
-      "attempted_at": "2026-12-08T08:05:31+08:00"
+      "attempted_at": "2026-12-08T18:53:59+08:00"
     },
     {
       "key": "shopee",
@@ -159,7 +159,7 @@
       "candidate": 0,
       "rejected": 0,
       "retained": 0,
-      "attempted_at": "2026-12-08T08:05:31+08:00"
+      "attempted_at": "2026-12-08T18:53:59+08:00"
     }
   ],
   "seen_history": {
@@ -309,19 +309,19 @@
     },
     "ae835eb16af5143a": {
       "first": "2026-10-01T17:46:38+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "d986b6bd5b02e8ec": {
       "first": "2026-10-01T17:46:38+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "593190cafd930eaa": {
       "first": "2026-10-01T17:46:38+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "1122671490fd1fb7": {
       "first": "2026-10-01T17:46:38+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "655ce7f7304382f4": {
       "first": "2026-10-01T17:46:38+08:00",
@@ -3961,7 +3961,7 @@
     },
     "70c8b4e7bc31b1d9": {
       "first": "2026-10-21T08:05:26+08:00",
-      "last": "2026-11-28T15:43:47+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "c800db2b36a60dad": {
       "first": "2026-10-21T08:05:26+08:00",
@@ -4349,7 +4349,7 @@
     },
     "b9d67a5a32900c0b": {
       "first": "2026-10-22T12:40:36+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "9c68c58ae0357ede": {
       "first": "2026-10-22T12:40:36+08:00",
@@ -4609,7 +4609,7 @@
     },
     "a329a69e0178872f": {
       "first": "2026-10-23T08:05:27+08:00",
-      "last": "2026-11-24T17:50:53+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "52ae5cfa29e1bf2e": {
       "first": "2026-10-23T08:05:27+08:00",
@@ -6573,7 +6573,7 @@
     },
     "44a8150653a88cd9": {
       "first": "2026-10-29T08:05:30+08:00",
-      "last": "2026-11-26T08:05:27+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "f9d1fc69ec122fe8": {
       "first": "2026-10-29T08:05:30+08:00",
@@ -8105,7 +8105,7 @@
     },
     "b45444fc6f0b3492": {
       "first": "2026-11-03T08:05:30+08:00",
-      "last": "2026-11-04T14:14:57+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "17168e275117e1f8": {
       "first": "2026-11-03T08:05:30+08:00",
@@ -10345,7 +10345,7 @@
     },
     "4dbdf45a2a6885b7": {
       "first": "2026-11-10T15:13:54+08:00",
-      "last": "2026-11-10T15:13:54+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "f2310d5386ff155d": {
       "first": "2026-11-10T15:13:54+08:00",
@@ -10713,7 +10713,7 @@
     },
     "140d3961a89dee58": {
       "first": "2026-11-11T14:11:05+08:00",
-      "last": "2026-11-11T14:11:05+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "3ae0738cf4b61e6a": {
       "first": "2026-11-11T14:11:05+08:00",
@@ -12013,7 +12013,7 @@
     },
     "55d24e42f2d58366": {
       "first": "2026-11-16T08:05:31+08:00",
-      "last": "2026-12-04T08:05:44+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "0c27ac78202bc413": {
       "first": "2026-11-16T08:05:31+08:00",
@@ -12941,7 +12941,7 @@
     },
     "769dd074e4007c5f": {
       "first": "2026-11-19T08:05:28+08:00",
-      "last": "2026-11-19T08:05:28+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "bc32600e0a42bff2": {
       "first": "2026-11-19T08:05:28+08:00",
@@ -14553,7 +14553,7 @@
     },
     "ab348e01126b582e": {
       "first": "2026-11-24T17:50:53+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "fe809aab4949b34d": {
       "first": "2026-11-24T17:50:53+08:00",
@@ -15309,7 +15309,7 @@
     },
     "f9e6ab4327a36167": {
       "first": "2026-11-26T16:12:13+08:00",
-      "last": "2026-11-26T16:12:13+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "719cee77be3efb11": {
       "first": "2026-11-26T16:12:13+08:00",
@@ -16881,7 +16881,7 @@
     },
     "f57ec4c61af92865": {
       "first": "2026-12-02T00:00:13+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "5537a0d4fd5c4a0a": {
       "first": "2026-12-02T00:00:13+08:00",
@@ -17145,27 +17145,27 @@
     },
     "f91a1118dc5fe1bc": {
       "first": "2026-12-03T05:30:56+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "d69ff44b2172eb43": {
       "first": "2026-12-03T05:30:56+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "5afeda6ac9f51c74": {
       "first": "2026-12-03T05:30:56+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "ba65e6d9c1e56202": {
       "first": "2026-12-03T05:30:56+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "3e4a5db50293bc8a": {
       "first": "2026-12-03T05:30:56+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "0681aaab18051b5f": {
       "first": "2026-12-03T05:30:56+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "483a7659edde5a4e": {
       "first": "2026-12-03T05:30:56+08:00",
@@ -17317,7 +17317,7 @@
     },
     "e0c0fe8a0af68c98": {
       "first": "2026-12-03T08:05:31+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "31da273681022cb1": {
       "first": "2026-12-03T08:05:31+08:00",
@@ -17397,19 +17397,19 @@
     },
     "bfceb9e8f536f9ba": {
       "first": "2026-12-04T08:05:44+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "210fe5d74f412a40": {
       "first": "2026-12-04T08:05:44+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "480fe2edaa9ad98b": {
       "first": "2026-12-04T08:05:44+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "71590b85ffe5be68": {
       "first": "2026-12-04T08:05:44+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "f1acd05a9e90f69f": {
       "first": "2026-12-04T08:05:44+08:00",
@@ -17565,35 +17565,35 @@
     },
     "47356223d83b4f2a": {
       "first": "2026-12-05T03:01:35+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "4dbb563f37b55102": {
       "first": "2026-12-05T03:01:35+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "db13bdbd76b65b00": {
       "first": "2026-12-05T03:01:35+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "18c8d06e48d01511": {
       "first": "2026-12-05T03:01:35+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "adaca3db4ad925d7": {
       "first": "2026-12-05T03:01:35+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "f6597964af645256": {
       "first": "2026-12-05T03:01:35+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "ab7f135c73f56aec": {
       "first": "2026-12-05T03:01:35+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "8fc456e52a1cd860": {
       "first": "2026-12-05T03:01:35+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "0f0d01c2d28ccdc1": {
       "first": "2026-12-05T03:01:35+08:00",
@@ -17737,7 +17737,7 @@
     },
     "da43466a446a59ed": {
       "first": "2026-12-05T08:05:30+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "f0a40b9e3f30f3eb": {
       "first": "2026-12-05T08:05:30+08:00",
@@ -17869,7 +17869,7 @@
     },
     "c1c3006b75e61e39": {
       "first": "2026-12-05T15:40:23+08:00",
-      "last": "2026-12-07T02:43:04+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "a4cd9acccf5c6fe5": {
       "first": "2026-12-05T15:40:23+08:00",
@@ -17889,7 +17889,7 @@
     },
     "3857c64772133c89": {
       "first": "2026-12-05T15:40:23+08:00",
-      "last": "2026-12-06T15:27:22+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "dafa0a6c643a543c": {
       "first": "2026-12-05T15:40:23+08:00",
@@ -17961,11 +17961,11 @@
     },
     "2c68c14c0bfeeee8": {
       "first": "2026-12-06T02:46:00+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "6536a8f1cbbf4545": {
       "first": "2026-12-06T02:46:00+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "8f01055c5511acdf": {
       "first": "2026-12-06T02:46:00+08:00",
@@ -18177,7 +18177,7 @@
     },
     "4a1e4cf478cb21d6": {
       "first": "2026-12-07T02:43:04+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "ce36095f99646fa7": {
       "first": "2026-12-07T02:43:04+08:00",
@@ -18213,7 +18213,7 @@
     },
     "9f77127fde92eeb5": {
       "first": "2026-12-07T02:43:04+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "03e23beb629cae9b": {
       "first": "2026-12-07T02:43:04+08:00",
@@ -18229,7 +18229,7 @@
     },
     "4645c660c94a9bc2": {
       "first": "2026-12-07T02:43:04+08:00",
-      "last": "2026-12-07T08:05:39+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "46b851f50e880c59": {
       "first": "2026-12-07T02:43:04+08:00",
@@ -18361,7 +18361,7 @@
     },
     "953b4688f8e9b886": {
       "first": "2026-12-07T16:01:36+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "d5b09d8388ba17cc": {
       "first": "2026-12-07T16:01:36+08:00",
@@ -18385,7 +18385,7 @@
     },
     "ea5b6c0422834b43": {
       "first": "2026-12-07T16:01:36+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "20a186b566c2171d": {
       "first": "2026-12-07T16:01:36+08:00",
@@ -18401,7 +18401,7 @@
     },
     "3e1a16b2fbb036d8": {
       "first": "2026-12-07T16:01:36+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "61d02dcedef8e220": {
       "first": "2026-12-07T16:01:36+08:00",
@@ -18509,19 +18509,19 @@
     },
     "7292aed0996b6ca3": {
       "first": "2026-12-08T07:48:43+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "8a1bece6b58306cc": {
       "first": "2026-12-08T07:48:43+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "ef237a49abb270bf": {
       "first": "2026-12-08T07:48:43+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "218b0697e3300ded": {
       "first": "2026-12-08T07:48:43+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "e51b1a8cd882ed1b": {
       "first": "2026-12-08T07:48:43+08:00",
@@ -18529,7 +18529,7 @@
     },
     "d475fd73900c275d": {
       "first": "2026-12-08T07:48:43+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "6acdb7688fdd001a": {
       "first": "2026-12-08T07:48:43+08:00",
@@ -18593,7 +18593,7 @@
     },
     "570157f42684b660": {
       "first": "2026-12-08T08:05:31+08:00",
-      "last": "2026-12-08T08:05:31+08:00"
+      "last": "2026-12-08T18:53:59+08:00"
     },
     "c571cae2bcb52d00": {
       "first": "2026-12-08T08:05:31+08:00",
@@ -18634,6 +18634,162 @@
     "abaf4c3abefbdc06": {
       "first": "2026-12-08T08:05:31+08:00",
       "last": "2026-12-08T08:05:31+08:00"
+    },
+    "713b7fc493eba14a": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "2e4b8aefbe585fa8": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "ebe5d82761b380e5": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "8d1eac5ccbe138a1": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "e6aee246bd75f912": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "5f4dbdfe7093596e": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "c2899024c85d8e8b": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "2cf0714ae3408e17": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "606403dc5176be7e": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "bb74e9948df95669": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "fb12f0ff381d3d92": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "18322004d8fa5da8": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "cc609212ef5bcf44": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "5fc0bc7737f02527": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "77c969b85f8aa547": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "f2a1f7852d9477df": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "41ca7fe35a854762": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "3c6c7d47b7890af9": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "6336f7ede0d9aaf2": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "eae5493299fadf70": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "2eaa8bcfa86fb6f4": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "805ad84db5034361": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "c5679307b2d78e29": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "f94b856df0244fb0": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "d25dadef6c12e74a": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "497012411f55805b": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "5f40e8e38b3cb6cd": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "aee6748a87129efd": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "c0942f4f8ee6fa50": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "dffd0a6e6a015b8b": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "a43f4da746091d3b": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "f9375dcac999b18c": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "05b1db330071aeaf": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "2942a55524f1335b": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "89571692f184e6b8": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "90400ce59be44543": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "d91ea43e04d38a32": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "ee3d424d965ef437": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
+    },
+    "b04d996a4fb4e250": {
+      "first": "2026-12-08T18:53:59+08:00",
+      "last": "2026-12-08T18:53:59+08:00"
     }
   },
   "deals": [],
@@ -18658,7 +18814,7 @@
       "body_note": "",
       "published_at": "2026-12-03T19:41:15+08:00",
       "first_seen_at": "2026-12-04T08:05:44+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
+      "checked_at": "2026-12-08T18:53:59+08:00",
       "tags": [
         "餐飲食品",
         "任務"
@@ -18683,6 +18839,180 @@
     }
   ],
   "pending": [
+    {
+      "id": "cc609212ef5bcf44",
+      "source_key": "news_radar",
+      "source_name": "即時優惠雷達",
+      "source_type": "discovery",
+      "title": "《失落星船：馬拉松》限時免費玩 完整遊戲開放近一星期 - GameApps.hk",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU0ZidEhMMy00cUpTZS00QTJteFdHQl9HX3ZGTDVQM0RHOFZrRGRLamFPNk1xbmNJcmE5M0kwM0pOSFVDSDBWbi1CSS1FeXNWWXlDdW5paDlkeUdLY25pcWNINkZadzZsWEFnV1Y0bzdieEk0c3N0eWNPUXFEWk9WdldfeVNRTzJDZTR6VHRpUG8?oc=5",
+      "brand": "即時優惠雷達",
+      "summary": "《失落星船：馬拉松》限時免費玩 完整遊戲開放近一星期 GameApps.hk",
+      "benefit": "《失落星船：馬拉松》限時免費玩 完整遊戲開放近一星期 GameApps.hk",
+      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "steps": "內文未確認操作方式",
+      "limits": "庫存、名額與完整限制未確認",
+      "coupon_code": "",
+      "evidence": "《失落星船：馬拉松》限時免費玩 完整遊戲開放近一星期 GameApps.hk",
+      "evidence_excerpt": "《失落星船：馬拉松》限時免費玩 完整遊戲開放近一星期 GameApps.hk",
+      "body_read": false,
+      "body_note": "新聞索引摘要，尚未讀到原始條款",
+      "published_at": "2026-12-08T12:58:43+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
+      "checked_at": null,
+      "tags": [
+        "遊戲娛樂",
+        "免費"
+      ],
+      "category": "遊戲娛樂",
+      "status": "candidate",
+      "reasons": [
+        "只取得標題或摘要，未讀到活動內文",
+        "領取／購買方式未確認"
+      ],
+      "hurdles": [],
+      "end_date": null,
+      "discount": {
+        "kind": "free",
+        "percent": 100,
+        "label": "文中標示免費取得",
+        "strong": true
+      },
+      "discount_label": "文中標示免費取得",
+      "ease_label": "待確認",
+      "score": 35,
+      "deal_strength": "strong"
+    },
+    {
+      "id": "bb74e9948df95669",
+      "source_key": "news_radar",
+      "source_name": "即時優惠雷達",
+      "source_type": "discovery",
+      "title": "2027元旦免費領一卡通！高雄限量5000張「羊年限定款」，６點開搶地點曝光 - 食尚玩家",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9YSHRPSkNNeUExLWJnM1hqLS1rX0N5THZVTHY0WGhaSGJhUVhfTGZJVFRXbHZ5QkNETWdXTEhlOWplbFpQZTJKTlAxTkMzeGtJb2Zv?oc=5",
+      "brand": "即時優惠雷達",
+      "summary": "2027元旦免費領一卡通！高雄限量5000張「羊年限定款」，６點開搶地點曝光 食尚玩家",
+      "benefit": "2027元旦免費領一卡通！高雄限量5000張「羊年限定款」，６點開搶地點曝光 食尚玩家",
+      "eligibility": "2027元旦免費領一卡通！高雄限量5000張「羊年限定款」，６點開搶地點曝光 食尚玩家",
+      "steps": "內文未確認操作方式",
+      "limits": "2027元旦免費領一卡通！高雄限量5000張「羊年限定款」，６點開搶地點曝光 食尚玩家",
+      "coupon_code": "",
+      "evidence": "2027元旦免費領一卡通！高雄限量5000張「羊年限定款」，６點開搶地點曝光 食尚玩家",
+      "evidence_excerpt": "2027元旦免費領一卡通！高雄限量5000張「羊年限定款」，６點開搶地點曝光 食尚玩家",
+      "body_read": false,
+      "body_note": "新聞索引摘要，尚未讀到原始條款",
+      "published_at": "2026-12-08T11:30:00+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
+      "checked_at": null,
+      "tags": [
+        "免費"
+      ],
+      "category": "免費",
+      "status": "candidate",
+      "reasons": [
+        "只取得標題或摘要，未讀到活動內文",
+        "領取／購買方式未確認"
+      ],
+      "hurdles": [],
+      "end_date": null,
+      "discount": {
+        "kind": "free",
+        "percent": 100,
+        "label": "文中標示免費取得",
+        "strong": true
+      },
+      "discount_label": "文中標示免費取得",
+      "ease_label": "待確認",
+      "score": 35,
+      "deal_strength": "strong"
+    },
+    {
+      "id": "5f4dbdfe7093596e",
+      "source_key": "news_radar",
+      "source_name": "即時優惠雷達",
+      "source_type": "discovery",
+      "title": "為考生們加油打氣！芳茲門市限定轉大人滴雞精免費領 - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxOLXUtaTdieGhCbmJlTm9UMFVEUk5sbEJFa0Joa2RSdDNZTkVVNlFDUXB3UmFoNk16eHdsYng2Vno0VjBxMWp6cXJyYzQtSzFJVDU5cXZzMWlxcW03RW9UbUo1UTZFd2NMT3FRZ3hJOFdFTERaNnBzbTg3QVY2Vko1eHdJTlJnTWtONDAwVDdnckpJQmY0NGZrQ1pKZlplM2puUHFSMG9VY040NnRDTXdUVHRKNnFuclA3NXFraXhqSHU0akhVaVpFLW8zRGJQVWlSNVpiRWtNcVMwX2tVbWNfREExY09tTGVQUjEzRFBNbzFaekF3OWtyYkFHSW84eVJURlZONFR1aEdNWmx0bGgyeXhwVjRMU09CTURoVVFsMzRNckRubk40OE15SmRTejRRRUdOd0V6WHJ4ZXhQaFBYTmw1bV90SC10T3E0SWNKVXIybklmZUlKdHRDUFpFckE5Y01hWXFmbHdhaWdlaXFnZWUyT1Zya1lRVEdlNlBRcjd0ekQxWWV2UmVqdUM?oc=5",
+      "brand": "即時優惠雷達",
+      "summary": "為考生們加油打氣！芳茲門市限定轉大人滴雞精免費領 商傳媒",
+      "benefit": "為考生們加油打氣！芳茲門市限定轉大人滴雞精免費領 商傳媒",
+      "eligibility": "為考生們加油打氣！芳茲門市限定轉大人滴雞精免費領 商傳媒",
+      "steps": "內文未確認操作方式",
+      "limits": "為考生們加油打氣！芳茲門市限定轉大人滴雞精免費領 商傳媒",
+      "coupon_code": "",
+      "evidence": "為考生們加油打氣！芳茲門市限定轉大人滴雞精免費領 商傳媒",
+      "evidence_excerpt": "為考生們加油打氣！芳茲門市限定轉大人滴雞精免費領 商傳媒",
+      "body_read": false,
+      "body_note": "新聞索引摘要，尚未讀到原始條款",
+      "published_at": "2026-12-08T10:43:45+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
+      "checked_at": null,
+      "tags": [
+        "免費"
+      ],
+      "category": "免費",
+      "status": "candidate",
+      "reasons": [
+        "只取得標題或摘要，未讀到活動內文",
+        "領取／購買方式未確認"
+      ],
+      "hurdles": [
+        "指定門市／地區"
+      ],
+      "end_date": null,
+      "discount": {
+        "kind": "free",
+        "percent": 100,
+        "label": "文中標示免費取得",
+        "strong": true
+      },
+      "discount_label": "文中標示免費取得",
+      "ease_label": "待確認",
+      "score": 35,
+      "deal_strength": "strong"
+    },
+    {
+      "id": "d25dadef6c12e74a",
+      "source_key": "news_radar",
+      "source_name": "即時優惠雷達",
+      "source_type": "discovery",
+      "title": "《Pokémon Champions》免費領取牽絆變身甲賀忍蛙！12月挑戰系列賽登場 - Pokemon Hubs",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54SHEtTzR3Vi10RF9VOXdXRlJmOGRrNTQyMmkxQ2FPZHlvajRNS0hTRzc5dXpOQjlTSVkwQXlFWllvdmotVW0yazZ2QTh5M0hvZ2c?oc=5",
+      "brand": "即時優惠雷達",
+      "summary": "《Pokémon Champions》免費領取牽絆變身甲賀忍蛙！12月挑戰系列賽登場 Pokemon Hubs",
+      "benefit": "《Pokémon Champions》免費領取牽絆變身甲賀忍蛙！12月挑戰系列賽登場 Pokemon Hubs",
+      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "steps": "《Pokémon Champions》免費領取牽絆變身甲賀忍蛙！12月挑戰系列賽登場 Pokemon Hubs",
+      "limits": "庫存、名額與完整限制未確認",
+      "coupon_code": "",
+      "evidence": "《Pokémon Champions》免費領取牽絆變身甲賀忍蛙！12月挑戰系列賽登場 Pokemon Hubs",
+      "evidence_excerpt": "《Pokémon Champions》免費領取牽絆變身甲賀忍蛙！12月挑戰系列賽登場 Pokemon Hubs",
+      "body_read": false,
+      "body_note": "新聞索引摘要，尚未讀到原始條款",
+      "published_at": "2026-12-08T09:47:07+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
+      "checked_at": null,
+      "tags": [
+        "免費"
+      ],
+      "category": "免費",
+      "status": "candidate",
+      "reasons": [
+        "只取得標題或摘要，未讀到活動內文"
+      ],
+      "hurdles": [],
+      "end_date": null,
+      "discount": {
+        "kind": "free",
+        "percent": 100,
+        "label": "文中標示免費取得",
+        "strong": true
+      },
+      "discount_label": "文中標示免費取得",
+      "ease_label": "待確認",
+      "score": 35,
+      "deal_strength": "strong"
+    },
     {
       "id": "ef237a49abb270bf",
       "source_key": "news_radar",
@@ -18727,48 +19057,6 @@
       "deal_strength": "strong"
     },
     {
-      "id": "3976961f32118669",
-      "source_key": "news_radar",
-      "source_name": "即時優惠雷達",
-      "source_type": "discovery",
-      "title": "《第五人格》團隊重磅新作《遺忘之海》破曉號測試正式開跑！免費領取限定時裝、打造專屬戰艦，五大平台同步開放！ - oneone宇宙",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBoN0o3ZXBOQndsdmFvcmNvQzdVLWhwMDliZGJTY0FIQWlqZExKU0c1WDZDd3JEUm5lT3lJQTY3alVEWWoyd1hJQ1RNNm83TzFveU04?oc=5",
-      "brand": "即時優惠雷達",
-      "summary": "《第五人格》團隊重磅新作《遺忘之海》破曉號測試正式開跑！免費領取限定時裝、打造專屬戰艦，五大平台同步開放！ oneone宇宙",
-      "benefit": "《第五人格》團隊重磅新作《遺忘之海》破曉號測試正式開跑！免費領取限定時裝、打造專屬戰艦，五大平台同步開放！ oneone宇宙",
-      "eligibility": "《第五人格》團隊重磅新作《遺忘之海》破曉號測試正式開跑！免費領取限定時裝、打造專屬戰艦，五大平台同步開放！ oneone宇宙",
-      "steps": "《第五人格》團隊重磅新作《遺忘之海》破曉號測試正式開跑！免費領取限定時裝、打造專屬戰艦，五大平台同步開放！ oneone宇宙",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "《第五人格》團隊重磅新作《遺忘之海》破曉號測試正式開跑！免費領取限定時裝、打造專屬戰艦，五大平台同步開放！ oneone宇宙",
-      "evidence_excerpt": "《第五人格》團隊重磅新作《遺忘之海》破曉號測試正式開跑！免費領取限定時裝、打造專屬戰艦，五大平台同步開放！ oneone宇宙",
-      "body_read": false,
-      "body_note": "新聞索引摘要，尚未讀到原始條款",
-      "published_at": "2026-12-05T17:04:51+08:00",
-      "first_seen_at": "2026-12-06T02:46:00+08:00",
-      "checked_at": null,
-      "tags": [
-        "免費"
-      ],
-      "category": "免費",
-      "status": "candidate",
-      "reasons": [
-        "只取得標題或摘要，未讀到活動內文"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": {
-        "kind": "free",
-        "percent": 100,
-        "label": "文中標示免費取得",
-        "strong": true
-      },
-      "discount_label": "文中標示免費取得",
-      "ease_label": "待確認",
-      "score": 35,
-      "deal_strength": "strong"
-    },
-    {
       "id": "f91a1118dc5fe1bc",
       "source_key": "ptt",
       "source_name": "PTT 省錢板",
@@ -18788,7 +19076,7 @@
       "body_note": "",
       "published_at": "2026-12-03T02:02:32+08:00",
       "first_seen_at": "2026-12-03T05:30:56+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
+      "checked_at": "2026-12-08T18:53:59+08:00",
       "tags": [
         "餐飲食品",
         "免費"
@@ -18814,95 +19102,6 @@
       "deal_strength": "strong"
     },
     {
-      "id": "15852a68dcebe072",
-      "source_key": "yahoo",
-      "source_name": "Yahoo 購物中心",
-      "source_type": "official",
-      "title": "線上獨家款 限時4折起",
-      "url": "https://tw.buy.yahoo.com?catitemid=158350",
-      "brand": "Yahoo 購物中心",
-      "summary": "特別推薦 補貨中 【The North Face 官方旗艦】線上獨家款｜北面男款黑色DRYVENT防水抓絨內裡三合一外套｜8AV74H0 $ 7,912 活動 券 貨到通知我 12/7-12/8TNF品牌日領券折更多 【The North Face 官方旗艦】線上獨家款｜北面男款",
-      "benefit": "12/7-12/8TNF品牌日領券折更多",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "特別推薦\n補貨中\n【The North Face 官方旗艦】線上獨家款｜北面男款黑色DRYVENT防水抓絨內裡三合一外套｜8AV74H0\n$\n7,912\n活動\n券\n貨到通知我\n12/7-12/8TNF品牌日領券折更多\n【The North Face 官方旗艦】線上獨家款｜北面男款灰色DRYVENT防水羽絨內裡三合一外套｜8GJ6C3F\n$\n12,812\n活動\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n12/7-12/8領券再7折【The North Face 官方旗艦】線上獨家款｜男款DWR防潑水連帽鋪棉外套\n$\n7,912\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n【The North Face 官方旗艦】線上獨家款｜北面女款紫色DRYVENT防水抓絨內裡三合一外套｜8DX3NNK\n$\n10,212\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n12/7-12/8領券再7折【The North Face 官方旗艦】線上獨家款｜男女款DRYVENT防水抓絨內裡三合一外套(多款任選)\n$\n7,712\n挑戰低價\n券\n加入購物車\n9 筆結果\n最新上架\n最新上架\n推薦排序\n價格低到高\n價格高到低\n銷量\n補貨中\n【The North Face 官方旗艦】線上獨家款｜北面男款黑色DRYVENT防水抓絨內裡三合一外套｜8AV74H0\n$\n7,912\n券\n貨到通知我\n12/7-12/8TNF品牌日領券折更多\n【The North Face 官方旗艦】線上獨家款｜北面男款灰色DRYVENT防水羽絨內裡三合一外套｜8GJ6C3F\n$\n12,812\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n12/7-12/8領券再7折【The North Face 官方旗艦】線上獨家款｜男款DWR防潑水連帽鋪棉外套\n$\n7,912\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n【The North Face 官方旗艦】線上獨家款｜北面女款紫色DRYVENT防水抓絨內裡三合一外套｜8DX3NNK\n$\n10,212\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n12/7-12/8領券再7折【The North Face 官方旗艦】線上獨家款｜男女款DRYVENT防水抓絨內裡三合一外套(多款任選)\n$\n7,712\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n12/7-12/8領券再7折【The North Face 官方旗艦】線上獨家款｜男女款舒適立領抓絨外套(多款任選)\n$\n2,912\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n12/7-12/8領券再7折【The North Face 官方旗艦】線上獨家款｜男女款質感保暖立領羽絨外套(多款任選)\n$\n6,712\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n12/7-12/8領券再7折【The North Face 官方旗艦】線上獨家款｜男女款DRYVENT防水三合一外套(多款任選)\n$\n10,212\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n【The North Face 官方旗艦】線上獨家款｜北面男女款FLASHDRY科技速乾/吸濕排汗短袖T恤(多款任選)\n$\n912\n挑戰低價\n券\n加入購物車\n1",
-      "evidence_excerpt": "特別推薦 補貨中 【The North Face 官方旗艦】線上獨家款｜北面男款黑色DRYVENT防水抓絨內裡三合一外套｜8AV74H0 $ 7,912 活動 券 貨到通知我 12/7-12/8TNF品牌日領券折更多 【The North Face 官方旗艦】線上獨家款｜北面男款灰色DRYVENT防水羽絨內裡三合一外套｜8GJ6C3F $ 12,812 活動 券 加入購物車 12/7-12/8TNF品牌日領券折更多 12/7-12/8領券再7折【The North Face 官方旗艦】線上獨家款｜男款DWR防潑水連帽鋪棉外套 $ 7,912 挑戰低價 券 加入購物車 12/7-12/8TNF品",
-      "body_read": true,
-      "body_note": "",
-      "published_at": null,
-      "first_seen_at": "2026-12-07T16:01:36+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
-      "tags": [
-        "其他"
-      ],
-      "category": "其他",
-      "status": "candidate",
-      "reasons": [
-        "最高／最低值，適用品項或組合尚須核對",
-        "領取／購買方式未確認",
-        "品類尚未確認，暫不因陌生品牌直接排除"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": {
-        "kind": "rate",
-        "percent": 60.0,
-        "label": "4 折起／限部分品項",
-        "strong": true,
-        "range_claim": true
-      },
-      "discount_label": "4 折起／限部分品項",
-      "ease_label": "待確認",
-      "score": 31,
-      "deal_strength": "strong"
-    },
-    {
-      "id": "6f0d9a8eb1b780e5",
-      "source_key": "yahoo",
-      "source_name": "Yahoo 購物中心",
-      "source_type": "official",
-      "title": "穿搭鞋款 滿額最高64折",
-      "url": "https://tw.buy.yahoo.com?catid=18029",
-      "brand": "Yahoo 購物中心",
-      "summary": "特別推薦 【The North Face 官方旗艦】北面男女款棕色營地鞋｜8D9AHGG 麵包鞋 $ 2,085 69折 挑戰低價 券 加入購物車 【The North Face 官方旗艦】北面女款灰色DRYVENT防水VECTIV徒步鞋｜8AFCF6I $ 2,919 69折 ",
-      "benefit": "12/7-12/8TNF品牌日領券折更多",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "特別推薦\n【The North Face 官方旗艦】北面男女款棕色營地鞋｜8D9AHGG 麵包鞋\n$\n2,085\n69折\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面女款灰色DRYVENT防水VECTIV徒步鞋｜8AFCF6I\n$\n2,919\n69折\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面女款米色LOGO印花拖鞋｜4T2SMIA\n$\n735\n69折\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面男款灰白色GORE-TEX專業防水耐磨徒步鞋｜8D9XQHJ\n$\n3,912\n69折\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面女款黑色DRYVENT防水抓地徒步鞋｜8G5JC4V\n$\n3,167\n69折\n挑戰低價\n券\n加入購物車\n41 筆結果\n最新上架\n最新上架\n推薦排序\n價格低到高\n價格高到低\n銷量\n【The North Face 官方旗艦】北面男女款棕色營地鞋｜8D9AHGG 麵包鞋\n$\n2,085\n69折\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面女款灰色DRYVENT防水VECTIV徒步鞋｜8AFCF6I\n$\n2,919\n69折\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面女款米色LOGO印花拖鞋｜4T2SMIA\n$\n735\n69折\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面男款灰白色GORE-TEX專業防水耐磨徒步鞋｜8D9XQHJ\n$\n3,912\n69折\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面女款黑色DRYVENT防水抓地徒步鞋｜8G5JC4V\n$\n3,167\n69折\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面男款白色耐磨抓地休閒鞋｜8AE3L6R\n$\n2,174\n69折\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面女款黑色舒適抓地野跑鞋｜8DB3L54\n$\n2,671\n69折\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面SUMMIT巔峰系列男女款橘色VECTIV野跑鞋｜8AEJKC0\n$\n11,380\n加入購物車\n【The North Face 官方旗艦】北面男女款黑色DWR防潑水營地鞋｜8G4KAGG\n$\n1,430\n69折\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面男女款黑藍拼接休閒鞋｜8G64VL4\n$\n2,190\n券\n加入購物車\n【The North Face 官方旗艦】北面男女款淺沙色VIBRAM橡膠大底抓地休閒鞋｜8DB2JX4\n$\n2,671\n69折\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n【The North Face 官方旗艦】北面男女款灰色VIBRAM橡膠大底抓地休閒鞋｜8DB2L4O\n$\n2,671\n69折\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面男女款黑色VIBRAM橡膠大底耐磨休閒鞋｜8AE9KY4\n$\n2,940\n券\n加入購物車\n【The North Face 官方旗艦】北面女款米色DRYVENT防水抓地徒步鞋｜8G6AKH8\n$\n3,690\n券\n加入購物車\n【The North Face 官方旗艦】北面男女款灰色GORE-TEX專業防水徒步鞋｜8ADUMIH\n$\n3,415\n69折\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面男女款灰色VIBRAM橡膠大底耐磨休閒鞋｜8AE9L3P\n$\n2,919\n69折\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面女款米白色GORE-TEX專業防水徒步鞋｜8AAB6T1\n$\n2,064\n券\n加入購物車\n【The North Face 官方旗艦】北面男款黑色抓地耐磨休閒靴｜817BKX7\n$\n6,380\n加入購物車\n【The North Face 官方旗艦】北面女款米白色DWR防潑水營地鞋｜5G2BU42\n$\n2,704\n8折\n挑戰低價\n加入購物車\n【The North Face 官方旗艦】北面男款灰色DWR防潑水營地鞋｜5G2FBI2\n$\n2,704\n8折\n挑戰低價\n加入購物車\n1\n2\n3",
-      "evidence_excerpt": "特別推薦 【The North Face 官方旗艦】北面男女款棕色營地鞋｜8D9AHGG 麵包鞋 $ 2,085 69折 挑戰低價 券 加入購物車 【The North Face 官方旗艦】北面女款灰色DRYVENT防水VECTIV徒步鞋｜8AFCF6I $ 2,919 69折 挑戰低價 券 加入購物車 【The North Face 官方旗艦】北面女款米色LOGO印花拖鞋｜4T2SMIA $ 735 69折 挑戰低價 券 加入購物車 【The North Face 官方旗艦】北面男款灰白色GORE-TEX專業防水耐磨徒步鞋｜8D9XQHJ $ 3,912 69折 挑戰低價 券 加入購物車 【",
-      "body_read": true,
-      "body_note": "",
-      "published_at": null,
-      "first_seen_at": "2026-12-07T16:01:36+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
-      "tags": [
-        "男性運動"
-      ],
-      "category": "男性運動",
-      "status": "candidate",
-      "reasons": [
-        "最高／最低值，適用品項或組合尚須核對",
-        "領取／購買方式未確認"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": {
-        "kind": "rate",
-        "percent": 36.0,
-        "label": "6.4 折起／限部分品項",
-        "strong": true,
-        "range_claim": true
-      },
-      "discount_label": "6.4 折起／限部分品項",
-      "ease_label": "待確認",
-      "score": 23,
-      "deal_strength": "strong"
-    },
-    {
       "id": "4a1e4cf478cb21d6",
       "source_key": "ptt",
       "source_name": "PTT 省錢板",
@@ -18922,7 +19121,7 @@
       "body_note": "",
       "published_at": "2026-12-06T18:55:10+08:00",
       "first_seen_at": "2026-12-07T02:43:04+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
+      "checked_at": "2026-12-08T18:53:59+08:00",
       "tags": [
         "餐飲食品"
       ],
@@ -18947,138 +19146,6 @@
       "deal_strength": "strong"
     },
     {
-      "id": "653baaefd384484f",
-      "source_key": "yahoo",
-      "source_name": "Yahoo 購物中心",
-      "source_type": "official",
-      "title": "防水衝鋒外套 領券再75折",
-      "url": "https://tw.buy.yahoo.com?catitemid=148895&sort=-sales_volume",
-      "brand": "Yahoo 購物中心",
-      "summary": "77 筆結果 最新上架 最新上架 推薦排序 價格低到高 價格高到低 銷量 12/7-12/8TNF品牌日領券折更多 12/7-12/8領券再7折【The North Face 官方旗艦】北面男款黑色DRYVENT防水衝鋒衣｜8DX1JK3 外套 $ 4,912 挑戰低價 券 加入",
-      "benefit": "12/7-12/8TNF品牌日領券折更多",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "77 筆結果\n最新上架\n最新上架\n推薦排序\n價格低到高\n價格高到低\n銷量\n12/7-12/8TNF品牌日領券折更多\n12/7-12/8領券再7折【The North Face 官方旗艦】北面男款黑色DRYVENT防水衝鋒衣｜8DX1JK3 外套\n$\n4,912\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n12/7-12/8領券再7折【The North Face 官方旗艦】北面男款綠色DRYVENT防水連帽外套｜8DX1KAL\n$\n3,664\n69折\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n【The North Face 官方旗艦】 北面女款藍色DRYVENT防水衝鋒衣｜8BWEBOA 外套\n$\n4,512\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n【The North Face 官方旗艦】北面女款米白色DRYVENT防水衝鋒衣｜8EYGQLI 外套\n$\n3,167\n69折\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n【The North Face 官方旗艦】 北面男款米白色M66DRYVENT防水衝鋒衣｜8DXJQLI 外套\n$\n4,512\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面女款藍色FUTURELIGHT防水納米殼衝鋒衣｜8DF1G7D 外套\n$\n5,897\n69折\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n【The North Face 官方旗艦】北面女款黑色FUTURELIGHT防水透氣衝鋒衣｜8DF1JK3 外套\n$\n9,504\n8折\n限時下殺\n券\n加入購物車\n【The North Face 官方旗艦】北面女款淺灰色DRYVENT防水可打包衝鋒衣｜8HRTMYB\n$\n10,704\n8折\n限時下殺\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n【The North Face 官方旗艦】北面兒童橘色DRYVENT防水衝鋒衣｜8DXMBOO 外套\n$\n3,440\n券\n加入購物車\n【The North Face 官方旗艦】 【經典ICON】北面男款黑色DryVent防水透氣衝鋒衣｜88XFJK3 外套\n$\n11,880\n加入購物車\n【The North Face 官方旗艦】北面SUMMIT巔峰系列GTX男款紅色GORE-TEX專業防水衝鋒衣｜8C8X619\n$\n28,800\n加入購物車\n【The North Face 官方旗艦】北面男款淺棕色DRYVENT防水可打包衝鋒衣｜8HR62MB\n$\n10,704\n8折\n限時下殺\n加入購物車\n【The North Face 官方旗艦】北面SUMMIT巔峰系列男款黑色FUTURELIGHT防水納米殼衝鋒衣｜8FJKJK3\n$\n16,880\n加入購物車\n【The North Face 官方旗艦】北面SUMMIT巔峰系列女款黑色FUTURELIGHT防水納米殼可打包衝鋒衣｜8HE1JK3\n$\n16,880\n加入購物車\nThe North Face 官方旗艦\nThe North Face 官方旗艦 北面女款紫色FUTURELIGHT防水納米殼衝鋒衣｜8DHZBOB 外套\n$\n6,369\n69折\n挑戰低價\n加入購物車\n【The North Face 官方旗艦】北面SUMMIT巔峰系列GTX男款黃色GORE-TEX專業防水衝鋒衣｜8C9MZU3\n$\n38,800\n加入購物車\n【The North Face 官方旗艦】北面GTX女款綠色GORE-TEX專業防水衝鋒衣｜8C88D5N\n$\n8,749\n69折\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n【The North Face 官方旗艦】北面女款灰色DRYVENT防水連帽外套｜8DFAGKP\n$\n3,167\n69折\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】 北面經典ICON女款黑色DRYVENT防水衝鋒衣｜88YXJK3 外套\n$\n10,380\n加入購物車\n【The North Face 官方旗艦】北面兒童淺藍色DRYVENT防水衝鋒衣｜8HM4H7M\n$\n9,380\n加入購物車\n1\n2\n3\n4",
-      "evidence_excerpt": "77 筆結果 最新上架 最新上架 推薦排序 價格低到高 價格高到低 銷量 12/7-12/8TNF品牌日領券折更多 12/7-12/8領券再7折【The North Face 官方旗艦】北面男款黑色DRYVENT防水衝鋒衣｜8DX1JK3 外套 $ 4,912 挑戰低價 券 加入購物車 12/7-12/8TNF品牌日領券折更多 12/7-12/8領券再7折【The North Face 官方旗艦】北面男款綠色DRYVENT防水連帽外套｜8DX1KAL $ 3,664 69折 挑戰低價 券 加入購物車 12/7-12/8TNF品牌日領券折更多 【The North Face 官方旗艦】 北面女款",
-      "body_read": true,
-      "body_note": "",
-      "published_at": null,
-      "first_seen_at": "2026-12-07T16:01:36+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
-      "tags": [
-        "其他"
-      ],
-      "category": "其他",
-      "status": "candidate",
-      "reasons": [
-        "領取／購買方式未確認",
-        "品類尚未確認，暫不因陌生品牌直接排除"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": {
-        "kind": "rate",
-        "percent": 31.0,
-        "label": "6.9 折",
-        "strong": true,
-        "range_claim": false
-      },
-      "discount_label": "6.9 折",
-      "ease_label": "待確認",
-      "score": 21,
-      "deal_strength": "strong"
-    },
-    {
-      "id": "274ce3b7395126e2",
-      "source_key": "yahoo",
-      "source_name": "Yahoo 購物中心",
-      "source_type": "official",
-      "title": "出遊小包 低至$1412",
-      "url": "https://tw.buy.yahoo.com?catid=18027",
-      "brand": "Yahoo 購物中心",
-      "summary": "特別推薦 【The North Face 官方旗艦】北面男女款黑色DWR防潑水休閒後背包｜8KEAWC9 筆電包/登山包 $ 5,880 加入購物車 The North Face 官方旗艦 【The North Face 官方旗艦】 北面男女款綠色DWR防潑水單肩包｜52SVD5",
-      "benefit": "12/7-12/8TNF品牌日領券折更多",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "特別推薦\n【The North Face 官方旗艦】北面男女款黑色DWR防潑水休閒後背包｜8KEAWC9 筆電包/登山包\n$\n5,880\n加入購物車\nThe North Face 官方旗艦\n【The North Face 官方旗艦】 北面男女款綠色DWR防潑水單肩包｜52SVD5M\n$\n1,847\n69折\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n12/7-12/8領券再7折【The North Face 官方旗艦】輕便出行｜男女款抽繩束口休閒後背包\n$\n1,212\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n12/7-12/8領券再7折【The North Face 官方旗艦】戶外機能｜男女款舒適背負休閒後背包\n$\n3,112\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面男女款灰色DWR防潑水休閒後背包｜3KYJMUC 筆電包/登山包\n$\n2,671\n69折\n挑戰低價\n券\n加入購物車\n141 筆結果\n最新上架\n最新上架\n推薦排序\n價格低到高\n價格高到低\n銷量\n【The North Face 官方旗艦】北面男女款黑色DWR防潑水休閒後背包｜8KEAWC9 筆電包/登山包\n$\n5,880\n加入購物車\nThe North Face 官方旗艦\n【The North Face 官方旗艦】 北面男女款綠色DWR防潑水單肩包｜52SVD5M\n$\n1,847\n69折\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n12/7-12/8領券再7折【The North Face 官方旗艦】輕便出行｜男女款抽繩束口休閒後背包\n$\n1,212\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n12/7-12/8領券再7折【The North Face 官方旗艦】戶外機能｜男女款舒適背負休閒後背包\n$\n3,112\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面男女款灰色DWR防潑水休閒後背包｜3KYJMUC 筆電包/登山包\n$\n2,671\n69折\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面男女款黃色多功能背法休閒斜背包｜8GJ8NOR\n$\n1,182\n69折\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面男女款綠棕拼接DWR防潑水休閒後背包｜52TBPE5 筆電包/登山包\n$\n1,430\n69折\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面男女款綠色DWR防潑水舒適背負腰包｜81ENNOI\n$\n1,082\n69折\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面ICON男女款淺綠色DWR防潑水可打包後背包｜52SSN2W 筆電包/登山包\n$\n4,880\n加入購物車\n【The North Face 官方旗艦】北面ICON男女款深灰色DWR防潑水可打包後背包｜52SSMV3 筆電包/登山包\n$\n4,880\n加入購物車\n【The North Face 官方旗艦】北面ICON男女款深灰色DWR防潑水背提兩用休閒旅行包｜52STMV3 筆電包/登山包\n$\n5,880\n加入購物車\n【The North Face 官方旗艦】北面男女款灰色可打包收納托特包｜8HNUG7O 斜背包\n$\n735\n69折\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面兒童白色復古緹花圖案毛帽｜8CGTIJD\n$\n1,280\n加入購物車\n【The North Face 官方旗艦】北面男女款棕色舒適保暖毛帽｜7WJHNMF\n$\n1,980\n加入購物車\n【The North Face 官方旗艦】北面男女款黑色華夫格針織保暖毛帽｜8HMPJK3\n$\n1,480\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n【The North Face 官方旗艦】北面男女款綠色休閒單肩包｜8AMVG57 斜背包\n$\n1,182\n69折\n挑戰低價\n券\n加入購物車\n【The North Face 官方旗艦】北面男女款黑色舒適保暖毛帽｜8HMSJK3\n$\n2,680\n加入購物車\n【The North Face 官方旗艦】北面男女款螢光綠DWR防潑水休閒單肩包｜8JCGY18 斜背包\n$\n1,480\n加入購物車\n【The North Face 官方旗艦】北面男女款灰色DWR防潑水休閒後背包｜8GJJY24 筆電包/登山包\n$\n3,380\n加入購物車\n【The North Face 官方旗艦】北面兒童綠色工裝風保暖毛帽｜8CGSW9V\n$\n1,280\n加入購物車\n<\n1\n2\n3\n4\n5\n6\n7\n8\n>",
-      "evidence_excerpt": "特別推薦 【The North Face 官方旗艦】北面男女款黑色DWR防潑水休閒後背包｜8KEAWC9 筆電包/登山包 $ 5,880 加入購物車 The North Face 官方旗艦 【The North Face 官方旗艦】 北面男女款綠色DWR防潑水單肩包｜52SVD5M $ 1,847 69折 挑戰低價 券 加入購物車 12/7-12/8TNF品牌日領券折更多 12/7-12/8領券再7折【The North Face 官方旗艦】輕便出行｜男女款抽繩束口休閒後背包 $ 1,212 挑戰低價 券 加入購物車 12/7-12/8TNF品牌日領券折更多 12/7-12/8領券再7折【Th",
-      "body_read": true,
-      "body_note": "",
-      "published_at": null,
-      "first_seen_at": "2026-12-07T16:01:36+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
-      "tags": [
-        "3C",
-        "家電日用",
-        "男性運動"
-      ],
-      "category": "3C",
-      "status": "candidate",
-      "reasons": [
-        "領取／購買方式未確認"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": {
-        "kind": "rate",
-        "percent": 31.0,
-        "label": "6.9 折",
-        "strong": true,
-        "range_claim": false
-      },
-      "discount_label": "6.9 折",
-      "ease_label": "待確認",
-      "score": 21,
-      "deal_strength": "strong"
-    },
-    {
-      "id": "34e9da2446c557cc",
-      "source_key": "yahoo",
-      "source_name": "Yahoo 購物中心",
-      "source_type": "official",
-      "title": "雙12直降最低價 滿額最高折550",
-      "url": "https://tw.buy.yahoo.com?catitemid=148892&sort=-sales_volume",
-      "brand": "Yahoo 購物中心",
-      "summary": "132 筆結果 最新上架 最新上架 推薦排序 價格低到高 價格高到低 銷量 12/7-12/8TNF品牌日領券折更多 12/7-12/8領券再7折【The North Face 官方旗艦】北面男款黑色DRYVENT防水衝鋒衣｜8DX1JK3 外套 $ 4,912 挑戰低價 券 加",
-      "benefit": "12/7-12/8TNF品牌日領券折更多",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "132 筆結果\n最新上架\n最新上架\n推薦排序\n價格低到高\n價格高到低\n銷量\n12/7-12/8TNF品牌日領券折更多\n12/7-12/8領券再7折【The North Face 官方旗艦】北面男款黑色DRYVENT防水衝鋒衣｜8DX1JK3 外套\n$\n4,912\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n12/7-12/8領券再7折【The North Face】男款DWR防潑水鋪棉外套(多款任選)\n$\n3,712\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n12/7-12/8領券再7折【The North Face 官方旗艦】線上獨家款｜男女款DRYVENT防水抓絨內裡三合一外套(多款任選)\n$\n7,712\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n【The North Face 官方旗艦】 北面女款藍色DRYVENT防水衝鋒衣｜8BWEBOA 外套\n$\n4,512\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n12/7-12/8領券再7折【The North Face】日常機能｜男女款簡約立領抓絨外套(多款任選)\n$\n2,512\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n12/7-12/8領券再7折【The North Face 官方旗艦】專業戶外｜男女款FUTURELIGHT防水納米殼羽絨三合一外套\n$\n13,812\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n【The North Face】簡約日常｜男女款舒適透氣長袖大學T/帽T(多款任選)\n$\n1,912\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n【The North Face 官方旗艦】線上獨家款｜北面男女款FLASHDRY科技速乾/吸濕排汗短袖T恤(多款任選)\n$\n912\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n【The North Face 官方旗艦】線上獨家款｜北面女款紫色DRYVENT防水抓絨內裡三合一外套｜8DX3NNK\n$\n10,212\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n12/7-12/8領券再7折【The North Face 官方旗艦】線上獨家款｜男女款質感保暖立領羽絨外套(多款任選)\n$\n6,712\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n【The North Face】戶外生活｜男女款純棉親膚大尺寸印花/郵票設計短袖T恤(多款任選)\n$\n812\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n12/7-12/8領券再7折【The North Face 官方旗艦】線上獨家款｜男女款舒適立領抓絨外套(多款任選)\n$\n2,912\n挑戰低價\n券\n加入購物車\nThe North Face 官方旗艦 北面女款黑色短袖T恤｜8F0VJK3\n$\n741\n挑戰低價\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n12/7-12/8領券再7折【The North Face 官方旗艦】輕暖百搭｜男女款DRYVENT連帽防水羽絨三合一外套\n$\n12,812\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n【The North Face 官方旗艦】 北面男款米白色M66DRYVENT防水衝鋒衣｜8DXJQLI 外套\n$\n4,512\n挑戰低價\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n【The North Face 官方旗艦】舒適百搭｜男女款潮流FLASHDRY速乾T恤(多款任選)\n$\n912\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n【The North Face 官方旗艦】北面男款黑色DWR防潑水防曬連帽外套｜8DGDJK3 抗UV\n$\n3,312\n券\n加入購物車\n【The North Face 官方旗艦】北面男女款紫色大尺寸印花長袖帽T｜8DQXBTR\n$\n1,940\n挑戰低價\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n【The North Face 官方旗艦】 北面女款黑色休閒長褲｜8DGMJK3\n$\n1,971\n券\n加入購物車\n12/7-12/8TNF品牌日領券折更多\n【The North Face 官方旗艦】北面男款黑色DWR防潑水輕量棋盤格外套｜8DG2JK3\n$\n5,112\n券\n加入購物車\n<\n1\n2\n3\n4\n5\n6\n7\n>",
-      "evidence_excerpt": "132 筆結果 最新上架 最新上架 推薦排序 價格低到高 價格高到低 銷量 12/7-12/8TNF品牌日領券折更多 12/7-12/8領券再7折【The North Face 官方旗艦】北面男款黑色DRYVENT防水衝鋒衣｜8DX1JK3 外套 $ 4,912 挑戰低價 券 加入購物車 12/7-12/8TNF品牌日領券折更多 12/7-12/8領券再7折【The North Face】男款DWR防潑水鋪棉外套(多款任選) $ 3,712 挑戰低價 券 加入購物車 12/7-12/8TNF品牌日領券折更多 12/7-12/8領券再7折【The North Face 官方旗艦】線上獨家款｜男女",
-      "body_read": true,
-      "body_note": "",
-      "published_at": null,
-      "first_seen_at": "2026-12-07T16:01:36+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
-      "tags": [
-        "男性運動"
-      ],
-      "category": "男性運動",
-      "status": "candidate",
-      "reasons": [
-        "領取／購買方式未確認"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": {
-        "kind": "rate",
-        "percent": 30.0,
-        "label": "7 折",
-        "strong": true,
-        "range_claim": false
-      },
-      "discount_label": "7 折",
-      "ease_label": "待確認",
-      "score": 20,
-      "deal_strength": "strong"
-    },
-    {
       "id": "570157f42684b660",
       "source_key": "ptt",
       "source_name": "PTT 省錢板",
@@ -19098,7 +19165,7 @@
       "body_note": "",
       "published_at": "2026-12-07T14:05:56+08:00",
       "first_seen_at": "2026-12-08T08:05:31+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
+      "checked_at": "2026-12-08T18:53:59+08:00",
       "tags": [
         "餐飲食品"
       ],
@@ -19122,25 +19189,157 @@
       "deal_strength": "strong"
     },
     {
-      "id": "c5a85280618551ac",
+      "id": "6336f7ede0d9aaf2",
       "source_key": "news_radar",
       "source_name": "即時優惠雷達",
       "source_type": "discovery",
-      "title": "達美樂「樂無邊鬆厚披薩」把邊變不見！買一送一再送可樂590元起 - NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9aZmdKX000czFITFp1bFpMLVhPTWV4MFJLUVpndVN5VEFfcUNldHRNZWRIWkRUUU50YXFNZU1oYlZFS2w4UkZhc2JxTjRGQlZ0Q2fSAVJBVV95cUxPWmZnSl9NNHMxSExadWxaTC1YT01leDBSS1FaZ3VTeVRBX3FDZXR0TWVkSFpEVFFOdGFxTWVNaGJWRUtsOFJGYXNicU40RkJWdENn?oc=5",
+      "title": "大巨蛋周邊聚餐首選！「必勝客歡樂吧」年末內用生啤買一送一 - 中華新聞雲／中華日報",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1wYmgxZ1N1Vm5aclpObXFIQVpscWVBb3JvVl9yWmVoSlRDbWZaMDdpb19aQzVGcE1JWk9jV2l4WWhWM3hsNlZTTi1qYmFwWE1GN2c?oc=5",
       "brand": "即時優惠雷達",
-      "summary": "達美樂「樂無邊鬆厚披薩」把邊變不見！買一送一再送可樂590元起 NOWnews今日新聞",
-      "benefit": "達美樂「樂無邊鬆厚披薩」把邊變不見！買一送一再送可樂590元起 NOWnews今日新聞",
+      "summary": "大巨蛋周邊聚餐首選！「必勝客歡樂吧」年末內用生啤買一送一 中華新聞雲／中華日報",
+      "benefit": "大巨蛋周邊聚餐首選！「必勝客歡樂吧」年末內用生啤買一送一 中華新聞雲／中華日報",
       "eligibility": "內文未列明額外資格；不代表所有人都適用",
       "steps": "內文未確認操作方式",
       "limits": "庫存、名額與完整限制未確認",
       "coupon_code": "",
-      "evidence": "達美樂「樂無邊鬆厚披薩」把邊變不見！買一送一再送可樂590元起 NOWnews今日新聞",
-      "evidence_excerpt": "達美樂「樂無邊鬆厚披薩」把邊變不見！買一送一再送可樂590元起 NOWnews今日新聞",
+      "evidence": "大巨蛋周邊聚餐首選！「必勝客歡樂吧」年末內用生啤買一送一 中華新聞雲／中華日報",
+      "evidence_excerpt": "大巨蛋周邊聚餐首選！「必勝客歡樂吧」年末內用生啤買一送一 中華新聞雲／中華日報",
       "body_read": false,
       "body_note": "新聞索引摘要，尚未讀到原始條款",
-      "published_at": "2026-12-07T17:54:40+08:00",
-      "first_seen_at": "2026-12-08T07:48:43+08:00",
+      "published_at": "2026-12-08T17:08:03+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
+      "checked_at": null,
+      "tags": [
+        "其他"
+      ],
+      "category": "其他",
+      "status": "candidate",
+      "reasons": [
+        "只取得標題或摘要，未讀到活動內文",
+        "領取／購買方式未確認",
+        "品類尚未確認，暫不因陌生品牌直接排除"
+      ],
+      "hurdles": [],
+      "end_date": null,
+      "discount": {
+        "kind": "bogo",
+        "percent": 50,
+        "label": "買一送一 · 同價商品約 5 折",
+        "strong": true
+      },
+      "discount_label": "買一送一 · 同價商品約 5 折",
+      "ease_label": "待確認",
+      "score": 18,
+      "deal_strength": "strong"
+    },
+    {
+      "id": "5f40e8e38b3cb6cd",
+      "source_key": "news_radar",
+      "source_name": "即時優惠雷達",
+      "source_type": "discovery",
+      "title": "免吹冷風看101煙火！必勝客歡樂吧限量8組VIP席，生啤買一送一79元|美食 - WalkerLand 窩客島",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5IMGN2eVB1SHpxRUh2dTljSkRoakVLdzVQRWZPV2tnay1FUVE0WWtock1HTGJ6QWUyVVp2eG9IYmdkYjltSjZIbm1nVzIxQTNBY05wVDVzaTR0NXVpdWc?oc=5",
+      "brand": "即時優惠雷達",
+      "summary": "免吹冷風看101煙火！必勝客歡樂吧限量8組VIP席，生啤買一送一79元|美食 WalkerLand 窩客島",
+      "benefit": "免吹冷風看101煙火！必勝客歡樂吧限量8組VIP席，生啤買一送一79元|美食 WalkerLand 窩客島",
+      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "steps": "內文未確認操作方式",
+      "limits": "免吹冷風看101煙火！必勝客歡樂吧限量8組VIP席，生啤買一送一79元|美食 WalkerLand 窩客島",
+      "coupon_code": "",
+      "evidence": "免吹冷風看101煙火！必勝客歡樂吧限量8組VIP席，生啤買一送一79元|美食 WalkerLand 窩客島",
+      "evidence_excerpt": "免吹冷風看101煙火！必勝客歡樂吧限量8組VIP席，生啤買一送一79元|美食 WalkerLand 窩客島",
+      "body_read": false,
+      "body_note": "新聞索引摘要，尚未讀到原始條款",
+      "published_at": "2026-12-08T16:42:00+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
+      "checked_at": null,
+      "tags": [
+        "其他"
+      ],
+      "category": "其他",
+      "status": "candidate",
+      "reasons": [
+        "只取得標題或摘要，未讀到活動內文",
+        "領取／購買方式未確認",
+        "品類尚未確認，暫不因陌生品牌直接排除"
+      ],
+      "hurdles": [],
+      "end_date": null,
+      "discount": {
+        "kind": "bogo",
+        "percent": 50,
+        "label": "買一送一 · 同價商品約 5 折",
+        "strong": true
+      },
+      "discount_label": "買一送一 · 同價商品約 5 折",
+      "ease_label": "待確認",
+      "score": 18,
+      "deal_strength": "strong"
+    },
+    {
+      "id": "e6aee246bd75f912",
+      "source_key": "news_radar",
+      "source_name": "即時優惠雷達",
+      "source_type": "discovery",
+      "title": "【LOPIA「買一送一」沒人搶 網揭2大致命原因】 包裝盤底凸起真的會有點不開心 >_< （#豬頭皮） - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi6wNBVV95cUxPaWxvX0VKamZZbTlWekk3Z3VWVVhoOENlMHlZOElKOEdCVXJwckJfUkZkVnhybjRKN3BNYW9ZbnZYVEJfUFRTYmxzb3VaVk9Ld281UnItT25jT2k4M2hFZ0FyUVlDaUlVaUxFU3ZaUXhhaC1veEk1QkhLT0tFaWZHUEQzWGxEeWZGVnVIeDRoVGFweHlNbEhOOGFhQzBOTHF0SUFxYkpzdzNlTW11dUkxVEh5WkRoNU1aT25nQnZ6MnFIclRMLVdaemdmSHVLLXctTkROMEZMd3BXVXJUTnpRNm5OVm53bFlDVWVDR3VNR1dGR2h6V0VFOEQ3aVlmT2VoVmxiN0pxYWtfR1JDLXFaTzBSdVBHdDVsa1pFVllZQkhEZVd5VUpIeFRhWk1PZk5XZmhvOWFmeEFvZVZ4ZzhZcFZNT0pXTTJJLVZUdmFaYnBZVWZjVWZNVC14dTFUb3EtRGRJUnM2UGxpOFRnSWVVcjBjTEllLV9TSUMyZmdTTVpUTlgzcjZOTEFyOFo4aDZqZUxfUTJTUUxUdGIyQ0NRSzdsWFVFMXdKSUROQlhGdFI1clhFV3g0VThvX1R2VGFKNmhMa3lvSFd5ZTh6ZXM2UXdYRy0wVE82Z3NlRFZoMTJaNENXdzRBZDdmYw?oc=5",
+      "brand": "即時優惠雷達",
+      "summary": "【LOPIA「買一送一」沒人搶 網揭2大致命原因】 包裝盤底凸起真的會有點不開心 >_< （#豬頭皮） Facebook",
+      "benefit": "【LOPIA「買一送一」沒人搶 網揭2大致命原因】",
+      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "steps": "內文未確認操作方式",
+      "limits": "庫存、名額與完整限制未確認",
+      "coupon_code": "",
+      "evidence": "【LOPIA「買一送一」沒人搶 網揭2大致命原因】\n包裝盤底凸起真的會有點不開心 >_<  （#豬頭皮） Facebook",
+      "evidence_excerpt": "【LOPIA「買一送一」沒人搶 網揭2大致命原因】 包裝盤底凸起真的會有點不開心 >_< （#豬頭皮） Facebook",
+      "body_read": false,
+      "body_note": "新聞索引摘要，尚未讀到原始條款",
+      "published_at": "2026-12-08T16:22:27+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
+      "checked_at": null,
+      "tags": [
+        "其他"
+      ],
+      "category": "其他",
+      "status": "candidate",
+      "reasons": [
+        "只取得標題或摘要，未讀到活動內文",
+        "領取／購買方式未確認",
+        "品類尚未確認，暫不因陌生品牌直接排除"
+      ],
+      "hurdles": [],
+      "end_date": null,
+      "discount": {
+        "kind": "bogo",
+        "percent": 50,
+        "label": "買一送一 · 同價商品約 5 折",
+        "strong": true
+      },
+      "discount_label": "買一送一 · 同價商品約 5 折",
+      "ease_label": "待確認",
+      "score": 18,
+      "deal_strength": "strong"
+    },
+    {
+      "id": "f94b856df0244fb0",
+      "source_key": "news_radar",
+      "source_name": "即時優惠雷達",
+      "source_type": "discovery",
+      "title": "必勝客啤酒買一送一、聖誕花圈比薩５折！達美樂買大送大「無邊披薩」新登場 - 食尚玩家",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEY1ZIdHV2U24tU2pmTWxwM0dOX25MdERlaXMyelZ0WFNhVW4yc3M4c2JjMHBRZWhTc1dOcGozdHJ4QnJuMV9RMGtCSjd4RlFhRkU0cg?oc=5",
+      "brand": "即時優惠雷達",
+      "summary": "必勝客啤酒買一送一、聖誕花圈比薩５折！達美樂買大送大「無邊披薩」新登場 食尚玩家",
+      "benefit": "必勝客啤酒買一送一、聖誕花圈比薩５折！達美樂買大送大「無邊披薩」新登場 食尚玩家",
+      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "steps": "內文未確認操作方式",
+      "limits": "庫存、名額與完整限制未確認",
+      "coupon_code": "",
+      "evidence": "必勝客啤酒買一送一、聖誕花圈比薩５折！達美樂買大送大「無邊披薩」新登場 食尚玩家",
+      "evidence_excerpt": "必勝客啤酒買一送一、聖誕花圈比薩５折！達美樂買大送大「無邊披薩」新登場 食尚玩家",
+      "body_read": false,
+      "body_note": "新聞索引摘要，尚未讀到原始條款",
+      "published_at": "2026-12-08T12:50:00+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
       "checked_at": null,
       "tags": [
         "餐飲食品"
@@ -19165,25 +19364,25 @@
       "deal_strength": "strong"
     },
     {
-      "id": "2a2e98a46739be1f",
+      "id": "2eaa8bcfa86fb6f4",
       "source_key": "news_radar",
       "source_name": "即時優惠雷達",
       "source_type": "discovery",
-      "title": "2026 KKday 限時加碼》12/7~12/13會員日-全站天天折$1212、夯爆商品買一送一、美食餐券折$250 - 卡優新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TVWQ3eENOWGtzTzNoQzFaWmJFcG03UTdfZ3BRc3AzVlE2Z2xBRC1DTTJ1X0YzQzR1SVo4REJuUEFxc25IRXgyVk1nMmtkal9VSXFiMDN4WlR1T3Vm?oc=5",
+      "title": "健康幣開放兌換！怎麼賺、門檻期限一次看 7-ELEVEN咖啡買一送一、大樹藥局5折起攻略 - Women's Health",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVm9ubFJqLVoxOXdKazBScnRYYlF6NGFIcUVxazk3ekFXODRMWFdVc3Zqb01oM2dDaGticWxtX2h2LUhNUDlPcVdjTDMteTloOTRYYkZvaWhzVGhaS244X2VhT3dSb2xxbVpUdW0wUUszaGNETDlTUmJQLWxLNTZwZlpBYVdnV09PTXBDVW10QUM2bm5iSVBCMHQtT2VPS2JsaDRMV2g0dUlyV1VtTV9fM1hONURMdEhZ?oc=5",
       "brand": "即時優惠雷達",
-      "summary": "2026 KKday 限時加碼》12/7~12/13會員日-全站天天折$1212、夯爆商品買一送一、美食餐券折$250 卡優新聞網",
-      "benefit": "2026 KKday 限時加碼》12/7~12/13會員日-全站天天折$1212、夯爆商品買一送一、美食餐券折$250 卡優新聞網",
-      "eligibility": "2026 KKday 限時加碼》12/7~12/13會員日-全站天天折$1212、夯爆商品買一送一、美食餐券折$250 卡優新聞網",
-      "steps": "內文未確認操作方式",
+      "summary": "健康幣開放兌換！怎麼賺、門檻期限一次看 7-ELEVEN咖啡買一送一、大樹藥局5折起攻略 Women's Health",
+      "benefit": "健康幣開放兌換！怎麼賺、門檻期限一次看 7-ELEVEN咖啡買一送一、大樹藥局5折起攻略 Women's Health",
+      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "steps": "健康幣開放兌換！怎麼賺、門檻期限一次看 7-ELEVEN咖啡買一送一、大樹藥局5折起攻略 Women's Health",
       "limits": "庫存、名額與完整限制未確認",
       "coupon_code": "",
-      "evidence": "2026 KKday 限時加碼》12/7~12/13會員日-全站天天折$1212、夯爆商品買一送一、美食餐券折$250 卡優新聞網",
-      "evidence_excerpt": "2026 KKday 限時加碼》12/7~12/13會員日-全站天天折$1212、夯爆商品買一送一、美食餐券折$250 卡優新聞網",
+      "evidence": "健康幣開放兌換！怎麼賺、門檻期限一次看 7-ELEVEN咖啡買一送一、大樹藥局5折起攻略 Women's Health",
+      "evidence_excerpt": "健康幣開放兌換！怎麼賺、門檻期限一次看 7-ELEVEN咖啡買一送一、大樹藥局5折起攻略 Women's Health",
       "body_read": false,
       "body_note": "新聞索引摘要，尚未讀到原始條款",
-      "published_at": "2026-12-07T16:43:18+08:00",
-      "first_seen_at": "2026-11-10T08:05:30+08:00",
+      "published_at": "2026-12-08T08:06:39+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
       "checked_at": null,
       "tags": [
         "餐飲食品"
@@ -19191,12 +19390,10 @@
       "category": "餐飲食品",
       "status": "candidate",
       "reasons": [
-        "只取得標題或摘要，未讀到活動內文",
-        "領取／購買方式未確認",
-        "超過 72 小時未重新讀取，需重查"
+        "只取得標題或摘要，未讀到活動內文"
       ],
       "hurdles": [],
-      "end_date": "2026-12-13",
+      "end_date": null,
       "discount": {
         "kind": "bogo",
         "percent": 50,
@@ -19213,17 +19410,17 @@
       "source_key": "news_radar",
       "source_name": "即時優惠雷達",
       "source_type": "discovery",
-      "title": "全家咖啡買一送一！「UCC 咖啡牛乳霜淇淋」回歸晚間限時29 元 「穀粒醇奶茶」新上市第2 件 8 折 - 上報Up Media",
+      "title": "全家咖啡買一送一！「UCC 咖啡牛乳霜淇淋」回歸晚間限時29 元 「穀粒醇奶茶」新上市第2 件 8 折 - 上報",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5QWjRndFYxWWNrZ2FMNjVqck5hZXNZSUhQclBjSEloTnA1aE5rWEFkOTA0RlJaZjJHODFIX0tmdFZPNTE2ZnhIWTlTdjdBemxPR1VhQTJsRTFWVkE?oc=5",
       "brand": "即時優惠雷達",
-      "summary": "全家咖啡買一送一！「UCC 咖啡牛乳霜淇淋」回歸晚間限時29 元 「穀粒醇奶茶」新上市第2 件 8 折 上報Up Media",
-      "benefit": "全家咖啡買一送一！「UCC 咖啡牛乳霜淇淋」回歸晚間限時29 元 「穀粒醇奶茶」新上市第2 件 8 折 上報Up Media",
+      "summary": "全家咖啡買一送一！「UCC 咖啡牛乳霜淇淋」回歸晚間限時29 元 「穀粒醇奶茶」新上市第2 件 8 折 上報",
+      "benefit": "全家咖啡買一送一！「UCC 咖啡牛乳霜淇淋」回歸晚間限時29 元 「穀粒醇奶茶」新上市第2 件 8 折 上報",
       "eligibility": "內文未列明額外資格；不代表所有人都適用",
       "steps": "內文未確認操作方式",
       "limits": "庫存、名額與完整限制未確認",
       "coupon_code": "",
-      "evidence": "全家咖啡買一送一！「UCC 咖啡牛乳霜淇淋」回歸晚間限時29 元 「穀粒醇奶茶」新上市第2 件 8 折 上報Up Media",
-      "evidence_excerpt": "全家咖啡買一送一！「UCC 咖啡牛乳霜淇淋」回歸晚間限時29 元 「穀粒醇奶茶」新上市第2 件 8 折 上報Up Media",
+      "evidence": "全家咖啡買一送一！「UCC 咖啡牛乳霜淇淋」回歸晚間限時29 元 「穀粒醇奶茶」新上市第2 件 8 折 上報",
+      "evidence_excerpt": "全家咖啡買一送一！「UCC 咖啡牛乳霜淇淋」回歸晚間限時29 元 「穀粒醇奶茶」新上市第2 件 8 折 上報",
       "body_read": false,
       "body_note": "新聞索引摘要，尚未讀到原始條款",
       "published_at": "2026-12-07T13:00:00+08:00",
@@ -19295,51 +19492,6 @@
       "deal_strength": "strong"
     },
     {
-      "id": "a81354088732e196",
-      "source_key": "news_radar",
-      "source_name": "即時優惠雷達",
-      "source_type": "discovery",
-      "title": "台灣知名麻辣火鍋宣布全面5折！雙店「連3天整桌半價」，訂位、 優惠規則曝光 - 風傳媒",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBReE95VTQzTld3ajJOQ09TbklOLU1FemNZak16Qmk0SFJLWXhTUDBfc25iUUlTSjRENjNfeGJWSFRfV1FYT2ZGZXZvWS1HR3NC?oc=5",
-      "brand": "即時優惠雷達",
-      "summary": "台灣知名麻辣火鍋宣布全面5折！雙店「連3天整桌半價」，訂位、 優惠規則曝光 風傳媒",
-      "benefit": "台灣知名麻辣火鍋宣布全面5折！雙店「連3天整桌半價」，訂位、 優惠規則曝光 風傳媒",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "台灣知名麻辣火鍋宣布全面5折！雙店「連3天整桌半價」，訂位、 優惠規則曝光 風傳媒",
-      "evidence_excerpt": "台灣知名麻辣火鍋宣布全面5折！雙店「連3天整桌半價」，訂位、 優惠規則曝光 風傳媒",
-      "body_read": false,
-      "body_note": "新聞索引摘要，尚未讀到原始條款",
-      "published_at": "2026-12-07T10:25:00+08:00",
-      "first_seen_at": "2026-12-07T16:01:36+08:00",
-      "checked_at": null,
-      "tags": [
-        "其他"
-      ],
-      "category": "其他",
-      "status": "candidate",
-      "reasons": [
-        "只取得標題或摘要，未讀到活動內文",
-        "領取／購買方式未確認",
-        "品類尚未確認，暫不因陌生品牌直接排除"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": {
-        "kind": "rate",
-        "percent": 50.0,
-        "label": "5 折",
-        "strong": true,
-        "range_claim": false
-      },
-      "discount_label": "5 折",
-      "ease_label": "待確認",
-      "score": 18,
-      "deal_strength": "strong"
-    },
-    {
       "id": "9f77127fde92eeb5",
       "source_key": "news_radar",
       "source_name": "即時優惠雷達",
@@ -19384,15 +19536,60 @@
       "deal_strength": "strong"
     },
     {
-      "id": "c571cae2bcb52d00",
+      "id": "3857c64772133c89",
+      "source_key": "news_radar",
+      "source_name": "即時優惠雷達",
+      "source_type": "discovery",
+      "title": "三星 40 吋電競螢幕下殺 63 折 亞馬遜特價創五個月新低 - 蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUUWxtUV9nZzR5UldrZk5mWDhrSnBsdm51M2hpMnd4a1dpMHI4ajN6aXV5SlhjWnQtUkR2RDh6MF9rRVN1UFpPQ0NYUnJWYWFVZlE?oc=5",
+      "brand": "即時優惠雷達",
+      "summary": "三星 40 吋電競螢幕下殺 63 折 亞馬遜特價創五個月新低 蕃新聞",
+      "benefit": "三星 40 吋電競螢幕下殺 63 折 亞馬遜特價創五個月新低 蕃新聞",
+      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "steps": "內文未確認操作方式",
+      "limits": "庫存、名額與完整限制未確認",
+      "coupon_code": "",
+      "evidence": "三星 40 吋電競螢幕下殺 63 折 亞馬遜特價創五個月新低 蕃新聞",
+      "evidence_excerpt": "三星 40 吋電競螢幕下殺 63 折 亞馬遜特價創五個月新低 蕃新聞",
+      "body_read": false,
+      "body_note": "新聞索引摘要，尚未讀到原始條款",
+      "published_at": "2026-12-05T09:38:59+08:00",
+      "first_seen_at": "2026-12-05T15:40:23+08:00",
+      "checked_at": null,
+      "tags": [
+        "3C"
+      ],
+      "category": "3C",
+      "status": "candidate",
+      "reasons": [
+        "只取得標題或摘要，未讀到活動內文",
+        "領取／購買方式未確認",
+        "超過 72 小時未重新讀取，需重查"
+      ],
+      "hurdles": [],
+      "end_date": null,
+      "discount": {
+        "kind": "rate",
+        "percent": 37.0,
+        "label": "6.3 折",
+        "strong": true,
+        "range_claim": false
+      },
+      "discount_label": "6.3 折",
+      "ease_label": "待確認",
+      "score": 13,
+      "deal_strength": "strong"
+    },
+    {
+      "id": "aee6748a87129efd",
       "source_key": "yahoo",
       "source_name": "Yahoo 購物中心",
       "source_type": "official",
-      "title": "$ 1,380",
-      "url": "https://tw.buy.yahoo.com/gdsale/ADISI-女圓領智能抑菌抗靜電保暖衣AU2321035-S-2XL-雙色麻灰-10898018.html",
+      "title": "$ 1,190",
+      "url": "https://tw.buy.yahoo.com/gdsale/adidas-愛迪達-DURAMO-RC-跑鞋-慢-12074111.html",
       "brand": "Yahoo 購物中心",
-      "summary": "$ 1,380",
-      "benefit": "$ 1,380",
+      "summary": "$ 1,190",
+      "benefit": "$ 1,190",
       "eligibility": "內文未列明額外資格；不代表所有人都適用",
       "steps": "內文未確認操作方式",
       "limits": "庫存、名額與完整限制未確認",
@@ -19402,7 +19599,7 @@
       "body_read": false,
       "body_note": "無法辨識活動內文（可能為動態頁）",
       "published_at": null,
-      "first_seen_at": "2026-12-08T08:05:31+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
       "checked_at": null,
       "tags": [
         "其他"
@@ -19424,15 +19621,15 @@
       "deal_strength": "unknown"
     },
     {
-      "id": "bcb08e825a55cd68",
+      "id": "05b1db330071aeaf",
       "source_key": "yahoo",
       "source_name": "Yahoo 購物中心",
       "source_type": "official",
-      "title": "Dirt Devil H2 TORNADO MAX POWER+ 地表深層吸塵專家 鋰電無線吸塵器 $ 1,980 $7,980 商品熱銷中",
-      "url": "https://tw.buy.yahoo.com/rushbuy?id=10777665",
+      "title": "【The North Face】男女款DWR防潑水戶外徒步長褲(多款任選) $ 2,912 $3,880 商品熱銷中",
+      "url": "https://tw.buy.yahoo.com/rushbuy?id=12232946",
       "brand": "Yahoo 購物中心",
-      "summary": "Dirt Devil H2 TORNADO MAX POWER+ 地表深層吸塵專家 鋰電無線吸塵器 $ 1,980 $7,980 商品熱銷中",
-      "benefit": "Dirt Devil H2 TORNADO MAX POWER+ 地表深層吸塵專家 鋰電無線吸塵器 $ 1,980 $7,980 商品熱銷中",
+      "summary": "【The North Face】男女款DWR防潑水戶外徒步長褲(多款任選) $ 2,912 $3,880 商品熱銷中",
+      "benefit": "【The North Face】男女款DWR防潑水戶外徒步長褲(多款任選) $ 2,912 $3,880 商品熱銷中",
       "eligibility": "內文未列明額外資格；不代表所有人都適用",
       "steps": "內文未確認操作方式",
       "limits": "庫存、名額與完整限制未確認",
@@ -19442,7 +19639,448 @@
       "body_read": false,
       "body_note": "無法辨識活動內文（可能為動態頁）",
       "published_at": null,
-      "first_seen_at": "2026-12-08T08:05:31+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
+      "checked_at": null,
+      "tags": [
+        "男性運動"
+      ],
+      "category": "男性運動",
+      "status": "candidate",
+      "reasons": [
+        "只取得標題或摘要，未讀到活動內文",
+        "折扣幅度或免費條件未獲數字佐證",
+        "領取／購買方式未確認"
+      ],
+      "hurdles": [],
+      "end_date": null,
+      "discount": null,
+      "discount_label": "折扣尚未確認",
+      "ease_label": "待確認",
+      "score": 10,
+      "deal_strength": "unknown"
+    },
+    {
+      "id": "89571692f184e6b8",
+      "source_key": "yahoo",
+      "source_name": "Yahoo 購物中心",
+      "source_type": "official",
+      "title": "【漢石齋】歡慶雙十二特賣1212天然A貨翡翠/和田玉/寶石 破盤出清 $ 1,212 $8,000 已搶 69 ％",
+      "url": "https://tw.buy.yahoo.com/rushbuy?id=12373102",
+      "brand": "Yahoo 購物中心",
+      "summary": "【漢石齋】歡慶雙十二特賣1212天然A貨翡翠/和田玉/寶石 破盤出清 $ 1,212 $8,000 已搶 69 ％",
+      "benefit": "【漢石齋】歡慶雙十二特賣1212天然A貨翡翠/和田玉/寶石 破盤出清 $ 1,212 $8,000 已搶 69 ％",
+      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "steps": "內文未確認操作方式",
+      "limits": "庫存、名額與完整限制未確認",
+      "coupon_code": "",
+      "evidence": "",
+      "evidence_excerpt": "",
+      "body_read": false,
+      "body_note": "無法辨識活動內文（可能為動態頁）",
+      "published_at": null,
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
+      "checked_at": null,
+      "tags": [
+        "其他"
+      ],
+      "category": "其他",
+      "status": "candidate",
+      "reasons": [
+        "只取得標題或摘要，未讀到活動內文",
+        "折扣幅度或免費條件未獲數字佐證",
+        "領取／購買方式未確認",
+        "品類尚未確認，暫不因陌生品牌直接排除"
+      ],
+      "hurdles": [],
+      "end_date": null,
+      "discount": null,
+      "discount_label": "折扣尚未確認",
+      "ease_label": "待確認",
+      "score": 10,
+      "deal_strength": "unknown"
+    },
+    {
+      "id": "90400ce59be44543",
+      "source_key": "yahoo",
+      "source_name": "Yahoo 購物中心",
+      "source_type": "official",
+      "title": "Moschino 金屬字母牛皮腰帶 四季必備百搭-多款可選 $ 4,988 $12,000 已搶 62 ％",
+      "url": "https://tw.buy.yahoo.com/rushbuy?id=10646048",
+      "brand": "Yahoo 購物中心",
+      "summary": "Moschino 金屬字母牛皮腰帶 四季必備百搭-多款可選 $ 4,988 $12,000 已搶 62 ％",
+      "benefit": "Moschino 金屬字母牛皮腰帶 四季必備百搭-多款可選 $ 4,988 $12,000 已搶 62 ％",
+      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "steps": "內文未確認操作方式",
+      "limits": "庫存、名額與完整限制未確認",
+      "coupon_code": "",
+      "evidence": "",
+      "evidence_excerpt": "",
+      "body_read": false,
+      "body_note": "無法辨識活動內文（可能為動態頁）",
+      "published_at": null,
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
+      "checked_at": null,
+      "tags": [
+        "其他"
+      ],
+      "category": "其他",
+      "status": "candidate",
+      "reasons": [
+        "只取得標題或摘要，未讀到活動內文",
+        "折扣幅度或免費條件未獲數字佐證",
+        "領取／購買方式未確認",
+        "品類尚未確認，暫不因陌生品牌直接排除"
+      ],
+      "hurdles": [],
+      "end_date": null,
+      "discount": null,
+      "discount_label": "折扣尚未確認",
+      "ease_label": "待確認",
+      "score": 10,
+      "deal_strength": "unknown"
+    },
+    {
+      "id": "d91ea43e04d38a32",
+      "source_key": "yahoo",
+      "source_name": "Yahoo 購物中心",
+      "source_type": "official",
+      "title": "【杏輝醫藥】優倍多YouBest 強力苦瓜胜肽膠囊 4入 (共240粒) $ 2,612 $5,596 商品熱銷中",
+      "url": "https://tw.buy.yahoo.com/rushbuy?id=11741687",
+      "brand": "Yahoo 購物中心",
+      "summary": "【杏輝醫藥】優倍多YouBest 強力苦瓜胜肽膠囊 4入 (共240粒) $ 2,612 $5,596 商品熱銷中",
+      "benefit": "【杏輝醫藥】優倍多YouBest 強力苦瓜胜肽膠囊 4入 (共240粒) $ 2,612 $5,596 商品熱銷中",
+      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "steps": "內文未確認操作方式",
+      "limits": "庫存、名額與完整限制未確認",
+      "coupon_code": "",
+      "evidence": "",
+      "evidence_excerpt": "",
+      "body_read": false,
+      "body_note": "無法辨識活動內文（可能為動態頁）",
+      "published_at": null,
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
+      "checked_at": null,
+      "tags": [
+        "其他"
+      ],
+      "category": "其他",
+      "status": "candidate",
+      "reasons": [
+        "只取得標題或摘要，未讀到活動內文",
+        "折扣幅度或免費條件未獲數字佐證",
+        "領取／購買方式未確認",
+        "品類尚未確認，暫不因陌生品牌直接排除"
+      ],
+      "hurdles": [],
+      "end_date": null,
+      "discount": null,
+      "discount_label": "折扣尚未確認",
+      "ease_label": "待確認",
+      "score": 10,
+      "deal_strength": "unknown"
+    },
+    {
+      "id": "b04d996a4fb4e250",
+      "source_key": "yahoo",
+      "source_name": "Yahoo 購物中心",
+      "source_type": "official",
+      "title": "【E-books X 大甲媽聯名限定組】二合一充電掛繩+台灣製造10000mAh固態行動電源 $ 1,212 $1,779 商品熱銷中",
+      "url": "https://tw.buy.yahoo.com/rushbuy?id=c811592",
+      "brand": "Yahoo 購物中心",
+      "summary": "【E-books X 大甲媽聯名限定組】二合一充電掛繩+台灣製造10000mAh固態行動電源 $ 1,212 $1,779 商品熱銷中",
+      "benefit": "【E-books X 大甲媽聯名限定組】二合一充電掛繩+台灣製造10000mAh固態行動電源 $ 1,212 $1,779 商品熱銷中",
+      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "steps": "內文未確認操作方式",
+      "limits": "庫存、名額與完整限制未確認",
+      "coupon_code": "",
+      "evidence": "",
+      "evidence_excerpt": "",
+      "body_read": false,
+      "body_note": "無法辨識活動內文（可能為動態頁）",
+      "published_at": null,
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
+      "checked_at": null,
+      "tags": [
+        "3C"
+      ],
+      "category": "3C",
+      "status": "candidate",
+      "reasons": [
+        "只取得標題或摘要，未讀到活動內文",
+        "折扣幅度或免費條件未獲數字佐證",
+        "領取／購買方式未確認"
+      ],
+      "hurdles": [],
+      "end_date": null,
+      "discount": null,
+      "discount_label": "折扣尚未確認",
+      "ease_label": "待確認",
+      "score": 10,
+      "deal_strength": "unknown"
+    },
+    {
+      "id": "2cf0714ae3408e17",
+      "source_key": "news_radar",
+      "source_name": "即時優惠雷達",
+      "source_type": "discovery",
+      "title": "Coupang酷澎雙12年終閃購精選品類7折起-天天兩波限時優惠-金車-生活冬季飲料新風味-火箭速配最快隔日到貨 - 中視全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMi0ARBVV95cUxNNnloY1RRWlNSMFpYWmFkYU40RTVoS09BZExENno1NkI0OFNpQnNNYnFxX29oREo1RzlvZ3ZEclBXbDBGeEhfOHlRd1RxeWZpdWlPNDRxbXk5bVVHX1hfTVRXT2V6Qk4wOUlNUkc2eWRLQnZjMmNwdWFtQk8yNWpUajFqUzZEQ3J1d3BuVFlwVVZqeTl5UE8yZzJqMGdPbHJKNE41dWthUHFjdnR1eV80R0s5LXZyWVNnNUd4QlVfclY2Tm5Sd3VwNnZGNzNHTTM0MzljS01DaEJpaFRiZGxac0dmRHFLVW5WUTN0dGFzV1puOElCSk5FbldMSHJZams4UEk5UHdnYnJZcms4Tkx6ZHdyb0Z5bUNFN0NKb3V0d2stT3lFWDhwSVpDSzQ0QnkzOWRXN2JMYmVyRHlZa3o0ZThzTDNyb2VPaUF2ZzVWTTZRbGh3a0U3anpERUNXdzVPS2xvV1FWanRBODJudHl5V1EwNW5qcjl0STlrbGN4RkJST2xGU3dOU0dzZllnNE1HTDdMUXRNTWRKME50b3A3ODQwTkItQm43R2Z1SFpjY04yMjBMaURreXRLX1VRZjhxOW83MjJIdjhZdXFCSmJUcGdpSkg5eTdYb2lmRmREMlpPLV9iZ2lPM05OU0RPVzdZRU1HbW5vZ1ZRUGZyZkFqemRrTlJqSUo5Znc4MWZ6dk0tdG5Bc2FQM3Y0ZjFQbHVCTVpZQWo1MEQ1YzBVaXZLN2hCS2c3RVNNSGhZdGFCX05LRzNoN1htMnByWFVvQkdV?oc=5",
+      "brand": "即時優惠雷達",
+      "summary": "Coupang酷澎雙12年終閃購精選品類7折起-天天兩波限時優惠-金車-生活冬季飲料新風味-火箭速配最快隔日到貨 中視全球資訊網",
+      "benefit": "Coupang酷澎雙12年終閃購精選品類7折起-天天兩波限時優惠-金車-生活冬季飲料新風味-火箭速配最快隔日到貨 中視全球資訊網",
+      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "steps": "內文未確認操作方式",
+      "limits": "庫存、名額與完整限制未確認",
+      "coupon_code": "",
+      "evidence": "Coupang酷澎雙12年終閃購精選品類7折起-天天兩波限時優惠-金車-生活冬季飲料新風味-火箭速配最快隔日到貨 中視全球資訊網",
+      "evidence_excerpt": "Coupang酷澎雙12年終閃購精選品類7折起-天天兩波限時優惠-金車-生活冬季飲料新風味-火箭速配最快隔日到貨 中視全球資訊網",
+      "body_read": false,
+      "body_note": "新聞索引摘要，尚未讀到原始條款",
+      "published_at": "2026-12-08T18:00:00+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
+      "checked_at": null,
+      "tags": [
+        "餐飲食品"
+      ],
+      "category": "餐飲食品",
+      "status": "candidate",
+      "reasons": [
+        "最高／最低值，適用品項或組合尚須核對",
+        "只取得標題或摘要，未讀到活動內文",
+        "領取／購買方式未確認"
+      ],
+      "hurdles": [],
+      "end_date": null,
+      "discount": {
+        "kind": "rate",
+        "percent": 30.0,
+        "label": "7 折起／限部分品項",
+        "strong": true,
+        "range_claim": true
+      },
+      "discount_label": "7 折起／限部分品項",
+      "ease_label": "待確認",
+      "score": 10,
+      "deal_strength": "strong"
+    },
+    {
+      "id": "fb12f0ff381d3d92",
+      "source_key": "news_radar",
+      "source_name": "即時優惠雷達",
+      "source_type": "discovery",
+      "title": "小青新咖啡節週末碧潭登場 逛市集買農產領百元券 - 報新聞 Mega News",
+      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPUDNrYTV5Uzh6enA4X2RneFpLRFIwN2llNjlNenlGZmNvZGdwZkMtZmh3aG5mMmxKNV9PajZ1RFBjYXdpUXp5SlNZdjk3eU9fLUx1VHJ6Wl9WTUw2U3VUOVBXb3ktSjJjMkE4TnFyS3E2MnZyQXMyZ2FPd2xGYnVfM1JEcnRqd2NXV0dfZHhHc3I4c0FXb2JPdXQ4UXVqM1RKbWs2MVlkZUdCVGZldTNJQTZPMGktVVVaQW9udjI4V21rVnpBUTkzOHBoRF8wWkxRa0pEdE9IWEFWNVlPUWpNbGtxVEZqZS1pWnI4WFVuM3VmTVA0TlYwcnNhR0IyUzVwYVB4RmZBTm5CZHZra2VxS0FEX0hfOUZnOC1IU3lFbWZFcFBBTnpmR0JfTEZLUWEwMW12NzFzVUs5MERNNTc3V1hQNGllRkFiV2hnSVVKeE9FNHY0S2RoOV9abWtfM3ozSlJwai01SQ?oc=5",
+      "brand": "即時優惠雷達",
+      "summary": "小青新咖啡節週末碧潭登場 逛市集買農產領百元券 報新聞 Mega News",
+      "benefit": "小青新咖啡節週末碧潭登場 逛市集買農產領百元券 - 報新聞 Mega News",
+      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "steps": "內文未確認操作方式",
+      "limits": "庫存、名額與完整限制未確認",
+      "coupon_code": "",
+      "evidence": "小青新咖啡節週末碧潭登場 逛市集買農產領百元券 報新聞 Mega News",
+      "evidence_excerpt": "小青新咖啡節週末碧潭登場 逛市集買農產領百元券 報新聞 Mega News",
+      "body_read": false,
+      "body_note": "新聞索引摘要，尚未讀到原始條款",
+      "published_at": "2026-12-08T18:30:10+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
+      "checked_at": null,
+      "tags": [
+        "餐飲食品"
+      ],
+      "category": "餐飲食品",
+      "status": "candidate",
+      "reasons": [
+        "只取得標題或摘要，未讀到活動內文",
+        "折扣幅度或免費條件未獲數字佐證",
+        "領取／購買方式未確認"
+      ],
+      "hurdles": [],
+      "end_date": null,
+      "discount": null,
+      "discount_label": "折扣尚未確認",
+      "ease_label": "待確認",
+      "score": 0,
+      "deal_strength": "unknown"
+    },
+    {
+      "id": "c2899024c85d8e8b",
+      "source_key": "news_radar",
+      "source_name": "即時優惠雷達",
+      "source_type": "discovery",
+      "title": "2026嘉義國際咖啡市集12/12登場！逾20家日韓品牌、東京預約制名店免費逛 - ELLE",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DbzFpWW1uQnkzXzlzTjc3Y3NvYzJGTTJlUDZOTXNsNmdVdFNzNzYxeXlYbUJNak0tM19fek1Yc1llbEY0Z3BLSGszVTNJUm9rZS1pdDRuVkRrckpBWG90a0FNN1lEc1I5ZE4yMWlVR3dNdFRqNUtGYS1QdEZHZw?oc=5",
+      "brand": "即時優惠雷達",
+      "summary": "2026嘉義國際咖啡市集12/12登場！逾20家日韓品牌、東京預約制名店免費逛 ELLE",
+      "benefit": "2026嘉義國際咖啡市集12/12登場！逾20家日韓品牌、東京預約制名店免費逛 ELLE",
+      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "steps": "內文未確認操作方式",
+      "limits": "庫存、名額與完整限制未確認",
+      "coupon_code": "",
+      "evidence": "2026嘉義國際咖啡市集12/12登場！逾20家日韓品牌、東京預約制名店免費逛 ELLE",
+      "evidence_excerpt": "2026嘉義國際咖啡市集12/12登場！逾20家日韓品牌、東京預約制名店免費逛 ELLE",
+      "body_read": false,
+      "body_note": "新聞索引摘要，尚未讀到原始條款",
+      "published_at": "2026-12-08T18:28:03+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
+      "checked_at": null,
+      "tags": [
+        "餐飲食品"
+      ],
+      "category": "餐飲食品",
+      "status": "candidate",
+      "reasons": [
+        "只取得標題或摘要，未讀到活動內文",
+        "折扣幅度或免費條件未獲數字佐證",
+        "領取／購買方式未確認"
+      ],
+      "hurdles": [],
+      "end_date": null,
+      "discount": null,
+      "discount_label": "折扣尚未確認",
+      "ease_label": "待確認",
+      "score": 0,
+      "deal_strength": "unknown"
+    },
+    {
+      "id": "5fc0bc7737f02527",
+      "source_key": "news_radar",
+      "source_name": "即時優惠雷達",
+      "source_type": "discovery",
+      "title": "酷航12/12限時優惠！台北直飛星日韓2599元起 Trip.com日韓機票99元起 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxQdVdxSGFCMGlBWk5zaW1vMFdxNF9LZXF2T0tmNWMwZzZadnBFaFpDdE5nSmkzVzNybjQ5eks0NEgxMnpDbmlVOWZycERramk4Mm02Sm1WRDFvaTNBXzFLN0hzQVk2Y1o1cl82WHJQc21TbS1IdTZoT3l4TTM2MllfcUliWVMyZWFsSDNqdndWcGJrM1ZNa0NMV2pLc2xocG9zMVVaNVU3MVFCSUMtMUhHeHo5TzJ4RVU1ZXR1UWsyXzRqekM2a2V4T2IzZ2V0dFRmdE9ST3M0T0xQaGQxcmVoOHFrZ29XYVZpR1F1MkNYMmE5VmNHRjY0VzJsQnljXzdpd2l2Q0djUFoxaXpTcENsN2xlX25aNUZyMjRKNmpyejNqVjYzMWU5dWdpU2hwMUpJVDdXQ3dCbFFsZlphNk5McFowLVBCNXhIeFd1U0hQdFlJZ0RDSnRpSExmeW0xeFRhZDNaWkJsM3ZQY3M?oc=5",
+      "brand": "即時優惠雷達",
+      "summary": "酷航12/12限時優惠！台北直飛星日韓2599元起 Trip.com日韓機票99元起 Yahoo新聞",
+      "benefit": "酷航12/12限時優惠！台北直飛星日韓2599元起 Trip.com日韓機票99元起 - Yahoo新聞",
+      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "steps": "內文未確認操作方式",
+      "limits": "庫存、名額與完整限制未確認",
+      "coupon_code": "",
+      "evidence": "酷航12/12限時優惠！台北直飛星日韓2599元起 Trip.com日韓機票99元起 Yahoo新聞",
+      "evidence_excerpt": "酷航12/12限時優惠！台北直飛星日韓2599元起 Trip.com日韓機票99元起 Yahoo新聞",
+      "body_read": false,
+      "body_note": "新聞索引摘要，尚未讀到原始條款",
+      "published_at": "2026-12-08T18:26:00+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
+      "checked_at": null,
+      "tags": [
+        "其他"
+      ],
+      "category": "其他",
+      "status": "candidate",
+      "reasons": [
+        "只取得標題或摘要，未讀到活動內文",
+        "折扣幅度或免費條件未獲數字佐證",
+        "領取／購買方式未確認",
+        "品類尚未確認，暫不因陌生品牌直接排除"
+      ],
+      "hurdles": [],
+      "end_date": null,
+      "discount": null,
+      "discount_label": "折扣尚未確認",
+      "ease_label": "待確認",
+      "score": 0,
+      "deal_strength": "unknown"
+    },
+    {
+      "id": "41ca7fe35a854762",
+      "source_key": "news_radar",
+      "source_name": "即時優惠雷達",
+      "source_type": "discovery",
+      "title": "酷航限時優惠 台北直飛星日韓2599元起 - 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsb2Z0cGdFRW5DQnJGUkRLM0xQLWlKVjJtZl80dDF5OGZDbjYxZDhVT2t5TGNTUlhZU3NTc1hxcjhHMlM1d2FtcFR2bjA5T3Q3cHpkRFdCdC1rVV9U?oc=5",
+      "brand": "即時優惠雷達",
+      "summary": "酷航限時優惠 台北直飛星日韓2599元起 鏡週刊Mirror Media",
+      "benefit": "酷航限時優惠 台北直飛星日韓2599元起 - 鏡週刊Mirror Media",
+      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "steps": "內文未確認操作方式",
+      "limits": "庫存、名額與完整限制未確認",
+      "coupon_code": "",
+      "evidence": "酷航限時優惠 台北直飛星日韓2599元起 鏡週刊Mirror Media",
+      "evidence_excerpt": "酷航限時優惠 台北直飛星日韓2599元起 鏡週刊Mirror Media",
+      "body_read": false,
+      "body_note": "新聞索引摘要，尚未讀到原始條款",
+      "published_at": "2026-12-08T18:21:00+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
+      "checked_at": null,
+      "tags": [
+        "其他"
+      ],
+      "category": "其他",
+      "status": "candidate",
+      "reasons": [
+        "只取得標題或摘要，未讀到活動內文",
+        "折扣幅度或免費條件未獲數字佐證",
+        "領取／購買方式未確認",
+        "品類尚未確認，暫不因陌生品牌直接排除"
+      ],
+      "hurdles": [],
+      "end_date": null,
+      "discount": null,
+      "discount_label": "折扣尚未確認",
+      "ease_label": "待確認",
+      "score": 0,
+      "deal_strength": "unknown"
+    },
+    {
+      "id": "eae5493299fadf70",
+      "source_key": "news_radar",
+      "source_name": "即時優惠雷達",
+      "source_type": "discovery",
+      "title": "2026台灣好好集活動啟動 南投縣推出三重優惠 - 蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9kVF9DM1IxWUx6RGVxanZBZWFFRmZzUzJjQzI1Yl9XQzlkNTIzeFJYZkIydnlod3VXVkhMWUVnaW9tQ1BoVG5RZ05fUWNoOWV1Q3c?oc=5",
+      "brand": "即時優惠雷達",
+      "summary": "2026台灣好好集活動啟動 南投縣推出三重優惠 蕃新聞",
+      "benefit": "2026台灣好好集活動啟動 南投縣推出三重優惠 - 蕃新聞",
+      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "steps": "內文未確認操作方式",
+      "limits": "庫存、名額與完整限制未確認",
+      "coupon_code": "",
+      "evidence": "2026台灣好好集活動啟動 南投縣推出三重優惠 蕃新聞",
+      "evidence_excerpt": "2026台灣好好集活動啟動 南投縣推出三重優惠 蕃新聞",
+      "body_read": false,
+      "body_note": "新聞索引摘要，尚未讀到原始條款",
+      "published_at": "2026-12-08T17:21:13+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
+      "checked_at": null,
+      "tags": [
+        "其他"
+      ],
+      "category": "其他",
+      "status": "candidate",
+      "reasons": [
+        "只取得標題或摘要，未讀到活動內文",
+        "折扣幅度或免費條件未獲數字佐證",
+        "領取／購買方式未確認",
+        "品類尚未確認，暫不因陌生品牌直接排除"
+      ],
+      "hurdles": [],
+      "end_date": null,
+      "discount": null,
+      "discount_label": "折扣尚未確認",
+      "ease_label": "待確認",
+      "score": 0,
+      "deal_strength": "unknown"
+    },
+    {
+      "id": "805ad84db5034361",
+      "source_key": "news_radar",
+      "source_name": "即時優惠雷達",
+      "source_type": "discovery",
+      "title": "雙12最殺家電優惠！恆隆行Dyson福利品直降萬元、可易家電降1212、LG新品現折4千｜揪愛Mei推好物 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxPM091ZzJ0THdpVFpUSU5HWi1kNDFXWUdkM1FZTFZBUVlUblZTa1h2Z0p5elBrQVZEWEcyLWwzUndQZm1UQUw2WHY4aTBsUVNsMHp0S3RuZEJjbWF3SGl5dTMxQ2NIOWgyQzBYOE53YVBmNjItQlBneThDZGJmLWczN1hwWk5ybExJOHhRT3EzYkZRQjFBWmNoTVNscndXNEhXcUNTRVBGLWl4bFNuX0pxTUdZU0VsaEVZSzg5dy0wU0ZjTS1VWGczSVRmOF9JMndURkJXTHRja0dxQmZvZVNQVEttclJTNEZzYkpjaEliSkxtMWVkZE1YOHNyMWYzbU02bmktWG5TVnBPMnZwWG11cFY4V0d4TmFfM2VrNjJGQkxGVWgzcDN3eWJxVDkteTRDNWU0YjQ0YXhXZEhvM0JNM1huWFBubnRWRGVaREIzZVNJR1ZtR2F4VFJ1RldkTGRLaW02WmJrUmRrb2RFTEN2TmJpN2lGMzZ2djFicEU3LUd3N05CRWZvcTlLeGtYa0hQRlZJLXZxQk91Q0laRnpuWEpQbi1uMTc4X1gtMXBlRVlZNjRxNEMxc1dMbC1MMjAxZUlPUm00c1hsaUc0YkVWNFA0U2RKM291SEdjcmRlRi00MkVDeUZQUXFuQ1NCYnZkVjR3OU5vWTFUS3Jpc3owWHRIaFdzTkdNaHZ1ZDZoM29VWUxlSlIzU0FR?oc=5",
+      "brand": "即時優惠雷達",
+      "summary": "雙12最殺家電優惠！恆隆行Dyson福利品直降萬元、可易家電降1212、LG新品現折4千｜揪愛Mei推好物 Yahoo新聞",
+      "benefit": "雙12最殺家電優惠！恆隆行Dyson福利品直降萬元、可易家電降1212、LG新品現折4千｜揪愛Mei推好物 Yahoo新聞",
+      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "steps": "內文未確認操作方式",
+      "limits": "庫存、名額與完整限制未確認",
+      "coupon_code": "",
+      "evidence": "雙12最殺家電優惠！恆隆行Dyson福利品直降萬元、可易家電降1212、LG新品現折4千｜揪愛Mei推好物 Yahoo新聞",
+      "evidence_excerpt": "雙12最殺家電優惠！恆隆行Dyson福利品直降萬元、可易家電降1212、LG新品現折4千｜揪愛Mei推好物 Yahoo新聞",
+      "body_read": false,
+      "body_note": "新聞索引摘要，尚未讀到原始條款",
+      "published_at": "2026-12-08T17:00:58+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
       "checked_at": null,
       "tags": [
         "家電日用"
@@ -19459,37 +20097,153 @@
       "discount": null,
       "discount_label": "折扣尚未確認",
       "ease_label": "待確認",
-      "score": 10,
+      "score": 0,
       "deal_strength": "unknown"
     },
     {
-      "id": "f318144b4b3477a8",
-      "source_key": "yahoo",
-      "source_name": "Yahoo 購物中心",
-      "source_type": "official",
-      "title": "【金安德森】旅行必備款★旅行袋/後背包(多款任選) $ 1,412 $1,980 商品熱銷中",
-      "url": "https://tw.buy.yahoo.com/rushbuy?id=12028664",
-      "brand": "Yahoo 購物中心",
-      "summary": "【金安德森】旅行必備款★旅行袋/後背包(多款任選) $ 1,412 $1,980 商品熱銷中",
-      "benefit": "【金安德森】旅行必備款★旅行袋/後背包(多款任選) $ 1,412 $1,980 商品熱銷中",
+      "id": "8d1eac5ccbe138a1",
+      "source_key": "news_radar",
+      "source_name": "即時優惠雷達",
+      "source_type": "discovery",
+      "title": "Steam極度好評《Arkheron》上線兩周後開放免費遊玩 開發商將於月底關閉 - 4Gamers",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNd2dRNTlHQ1lUc0cwUkhOVUhVeXdlbG9fb1RyZk8zdk9aTF9kZENBbGVQY1liTTNsVmhoUnI4b2cwZGxkSEU5YlBUcGwyWWRldXBmMC0tckl3M1hUR3hVNWwzQVpjQ1JQSjkyZGpTcnVjZ2VXWFhEbU5IdlpnX1VEZWRpUV9aMThhaWp3NzNwU3dZWTltU3FfaTNmYWFLczdZNEtUWEJB?oc=5",
+      "brand": "即時優惠雷達",
+      "summary": "Steam極度好評《Arkheron》上線兩周後開放免費遊玩 開發商將於月底關閉 4Gamers",
+      "benefit": "Steam極度好評《Arkheron》上線兩周後開放免費遊玩 開發商將於月底關閉 4Gamers",
       "eligibility": "內文未列明額外資格；不代表所有人都適用",
       "steps": "內文未確認操作方式",
       "limits": "庫存、名額與完整限制未確認",
       "coupon_code": "",
-      "evidence": "",
-      "evidence_excerpt": "",
+      "evidence": "Steam極度好評《Arkheron》上線兩周後開放免費遊玩 開發商將於月底關閉 4Gamers",
+      "evidence_excerpt": "Steam極度好評《Arkheron》上線兩周後開放免費遊玩 開發商將於月底關閉 4Gamers",
       "body_read": false,
-      "body_note": "無法辨識活動內文（可能為動態頁）",
-      "published_at": null,
-      "first_seen_at": "2026-12-08T08:05:31+08:00",
+      "body_note": "新聞索引摘要，尚未讀到原始條款",
+      "published_at": "2026-12-08T15:06:21+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
       "checked_at": null,
+      "tags": [
+        "遊戲娛樂"
+      ],
+      "category": "遊戲娛樂",
+      "status": "candidate",
+      "reasons": [
+        "只取得標題或摘要，未讀到活動內文",
+        "折扣幅度或免費條件未獲數字佐證",
+        "領取／購買方式未確認"
+      ],
+      "hurdles": [],
+      "end_date": null,
+      "discount": null,
+      "discount_label": "折扣尚未確認",
+      "ease_label": "待確認",
+      "score": 0,
+      "deal_strength": "unknown"
+    },
+    {
+      "id": "606403dc5176be7e",
+      "source_key": "news_radar",
+      "source_name": "即時優惠雷達",
+      "source_type": "discovery",
+      "title": "放置在桌面角落的鍛造工坊《Desktop Forge》Steam 免費推出 打出的劍決定冒險者生死 - Ludens Media",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE55YTdRb1Iyb3pTaHh3Qi1WbURxRzJxYmdJM2dqM1U3dFJrdG1GUWRlV2k5SkY3c1JkbWVkV1JvdmxtRFloZ010a3N3d0JqRXo5ZG0yTUJTX0ZWaTc2bFJma0JERHM5WWdIMUJBdVdPOHhBclFU?oc=5",
+      "brand": "即時優惠雷達",
+      "summary": "放置在桌面角落的鍛造工坊《Desktop Forge》Steam 免費推出 打出的劍決定冒險者生死 Ludens Media",
+      "benefit": "放置在桌面角落的鍛造工坊《Desktop Forge》Steam 免費推出 打出的劍決定冒險者生死 Ludens Media",
+      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "steps": "內文未確認操作方式",
+      "limits": "庫存、名額與完整限制未確認",
+      "coupon_code": "",
+      "evidence": "放置在桌面角落的鍛造工坊《Desktop Forge》Steam 免費推出 打出的劍決定冒險者生死 Ludens Media",
+      "evidence_excerpt": "放置在桌面角落的鍛造工坊《Desktop Forge》Steam 免費推出 打出的劍決定冒險者生死 Ludens Media",
+      "body_read": false,
+      "body_note": "新聞索引摘要，尚未讀到原始條款",
+      "published_at": "2026-12-08T13:50:00+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
+      "checked_at": null,
+      "tags": [
+        "遊戲娛樂"
+      ],
+      "category": "遊戲娛樂",
+      "status": "candidate",
+      "reasons": [
+        "只取得標題或摘要，未讀到活動內文",
+        "折扣幅度或免費條件未獲數字佐證",
+        "領取／購買方式未確認"
+      ],
+      "hurdles": [],
+      "end_date": null,
+      "discount": null,
+      "discount_label": "折扣尚未確認",
+      "ease_label": "待確認",
+      "score": 0,
+      "deal_strength": "unknown"
+    },
+    {
+      "id": "f2a1f7852d9477df",
+      "source_key": "news_radar",
+      "source_name": "即時優惠雷達",
+      "source_type": "discovery",
+      "title": "超商優惠！全家「5夯品」買1送1 拿鐵、美式加10元喝2杯 - TVBS新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1UdTJhQ3lrUWtmRzc0RUpyTEloQ1BwZ21IcjZpN2FvbVlMbW9qOVZBWmRzbFlwRzRJREJ4SDBkSWhfODAyVmhwOUd1ZmlHUQ?oc=5",
+      "brand": "即時優惠雷達",
+      "summary": "超商優惠！全家「5夯品」買1送1 拿鐵、美式加10元喝2杯 TVBS新聞",
+      "benefit": "超商優惠！全家「5夯品」買1送1 拿鐵、美式加10元喝2杯 - TVBS新聞",
+      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "steps": "內文未確認操作方式",
+      "limits": "庫存、名額與完整限制未確認",
+      "coupon_code": "",
+      "evidence": "超商優惠！全家「5夯品」買1送1 拿鐵、美式加10元喝2杯 TVBS新聞",
+      "evidence_excerpt": "超商優惠！全家「5夯品」買1送1 拿鐵、美式加10元喝2杯 TVBS新聞",
+      "body_read": false,
+      "body_note": "新聞索引摘要，尚未讀到原始條款",
+      "published_at": "2026-12-08T11:19:00+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
+      "checked_at": null,
+      "tags": [
+        "餐飲食品"
+      ],
+      "category": "餐飲食品",
+      "status": "candidate",
+      "reasons": [
+        "只取得標題或摘要，未讀到活動內文",
+        "折扣幅度或免費條件未獲數字佐證",
+        "領取／購買方式未確認"
+      ],
+      "hurdles": [],
+      "end_date": null,
+      "discount": null,
+      "discount_label": "折扣尚未確認",
+      "ease_label": "待確認",
+      "score": 0,
+      "deal_strength": "unknown"
+    },
+    {
+      "id": "713b7fc493eba14a",
+      "source_key": "ptt",
+      "source_name": "PTT 省錢板",
+      "source_type": "community",
+      "title": "台北捷運go 公館水園區聖誕拿點跟2元門票",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796697941.A.118.html",
+      "brand": "PTT 省錢板",
+      "summary": "Q:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬) A: no 台北捷運go 公館水園區聖誕拿點跟2元門票 每週看影片各兩點 (下週還有1次) https://i.mopix.cc/R8Laej.jpg 2點換50元的自來水水園區門票 https://i.m",
+      "benefit": "台北捷運go 公館水園區聖誕拿點跟2元門票",
+      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "steps": "內文未確認操作方式",
+      "limits": "庫存、名額與完整限制未確認",
+      "coupon_code": "",
+      "evidence": "Q:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬)\nA: no\n\n台北捷運go 公館水園區聖誕拿點跟2元門票\n\n每週看影片各兩點 (下週還有1次)\nhttps://i.mopix.cc/R8Laej.jpg\n2點換50元的自來水水園區門票\nhttps://i.mopix.cc/aNE1GY.jpg",
+      "evidence_excerpt": "Q:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬) A: no 台北捷運go 公館水園區聖誕拿點跟2元門票 每週看影片各兩點 (下週還有1次) https://i.mopix.cc/R8Laej.jpg 2點換50元的自來水水園區門票 https://i.mopix.cc/aNE1GY.jpg",
+      "body_read": true,
+      "body_note": "",
+      "published_at": "2026-12-08T10:45:41+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
+      "checked_at": "2026-12-08T18:53:59+08:00",
       "tags": [
         "其他"
       ],
       "category": "其他",
       "status": "candidate",
       "reasons": [
-        "只取得標題或摘要，未讀到活動內文",
         "折扣幅度或免費條件未獲數字佐證",
         "領取／購買方式未確認",
         "品類尚未確認，暫不因陌生品牌直接排除"
@@ -19499,247 +20253,164 @@
       "discount": null,
       "discount_label": "折扣尚未確認",
       "ease_label": "待確認",
-      "score": 10,
+      "score": 0,
       "deal_strength": "unknown"
     },
     {
-      "id": "c0b047f160483b0b",
-      "source_key": "yahoo",
-      "source_name": "Yahoo 購物中心",
-      "source_type": "official",
-      "title": "LONGCHAMP Le Pliage Xtra XS 奔馬烙印牛皮斜背水餃包-多色可選 $ 13,999 $20,000 已搶 10 ％",
-      "url": "https://tw.buy.yahoo.com/rushbuy?id=11906889",
-      "brand": "Yahoo 購物中心",
-      "summary": "LONGCHAMP Le Pliage Xtra XS 奔馬烙印牛皮斜背水餃包-多色可選 $ 13,999 $20,000 已搶 10 ％",
-      "benefit": "LONGCHAMP Le Pliage Xtra XS 奔馬烙印牛皮斜背水餃包-多色可選 $ 13,999 $20,000 已搶 10 ％",
+      "id": "18322004d8fa5da8",
+      "source_key": "news_radar",
+      "source_name": "即時優惠雷達",
+      "source_type": "discovery",
+      "title": "下殺萬元起！三頻Wi-Fi 7電競機TP-Link Archer GE550僅需6999，特價入手好時機。 #遊戲加速(254678) - Cool3c",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ac2FtRDRmVTh2ZU9lWDRaRi16b08teGZBa2pKWFhycnZ6QkJ6WGdxbjFVRjJKQjhKOUw5ZG93VjBOSlBuZGhOSHVabjFUUQ?oc=5",
+      "brand": "即時優惠雷達",
+      "summary": "下殺萬元起！三頻Wi-Fi 7電競機TP-Link Archer GE550僅需6999，特價入手好時機。 #遊戲加速(254678) Cool3c",
+      "benefit": "下殺萬元起！三頻Wi-Fi 7電競機TP-Link Archer GE550僅需6999，特價入手好時機",
       "eligibility": "內文未列明額外資格；不代表所有人都適用",
       "steps": "內文未確認操作方式",
       "limits": "庫存、名額與完整限制未確認",
       "coupon_code": "",
-      "evidence": "",
-      "evidence_excerpt": "",
+      "evidence": "下殺萬元起！三頻Wi-Fi 7電競機TP-Link Archer GE550僅需6999，特價入手好時機。 #遊戲加速(254678) Cool3c",
+      "evidence_excerpt": "下殺萬元起！三頻Wi-Fi 7電競機TP-Link Archer GE550僅需6999，特價入手好時機。 #遊戲加速(254678) Cool3c",
       "body_read": false,
-      "body_note": "無法辨識活動內文（可能為動態頁）",
-      "published_at": null,
-      "first_seen_at": "2026-12-08T08:05:31+08:00",
+      "body_note": "新聞索引摘要，尚未讀到原始條款",
+      "published_at": "2026-12-08T09:55:00+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
       "checked_at": null,
       "tags": [
-        "其他"
+        "3C",
+        "遊戲娛樂"
       ],
-      "category": "其他",
+      "category": "3C",
       "status": "candidate",
       "reasons": [
         "只取得標題或摘要，未讀到活動內文",
         "折扣幅度或免費條件未獲數字佐證",
-        "領取／購買方式未確認",
-        "品類尚未確認，暫不因陌生品牌直接排除"
+        "領取／購買方式未確認"
       ],
       "hurdles": [],
       "end_date": null,
       "discount": null,
       "discount_label": "折扣尚未確認",
       "ease_label": "待確認",
-      "score": 10,
+      "score": 0,
       "deal_strength": "unknown"
     },
     {
-      "id": "0f62d5b95b59917c",
-      "source_key": "yahoo",
-      "source_name": "Yahoo 購物中心",
-      "source_type": "official",
-      "title": "MIZUNO美津濃 男 短袖T恤上衣 多色選 _ 32TAD002xx $ 559 $880 即將售完",
-      "url": "https://tw.buy.yahoo.com/rushbuy?id=12076983",
-      "brand": "Yahoo 購物中心",
-      "summary": "MIZUNO美津濃 男 短袖T恤上衣 多色選 _ 32TAD002xx $ 559 $880 即將售完",
-      "benefit": "MIZUNO美津濃 男 短袖T恤上衣 多色選 _ 32TAD002xx $ 559 $880 即將售完",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "id": "2e4b8aefbe585fa8",
+      "source_key": "ptt",
+      "source_name": "PTT 省錢板",
+      "source_type": "community",
+      "title": "pchome 100P購物金",
+      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796694750.A.6E0.html",
+      "brand": "PTT 省錢板",
+      "summary": "【瘋搶雙12】指定會員禮專屬100P購物金(1P可折抵$1) 有效期限：2026/12/09~2026/12/13 https://i.mopix.cc/Zp3J1q.jpg 終於等到了 上次拿到是8月",
+      "benefit": "【瘋搶雙12】指定會員禮專屬100P購物金(1P可折抵$1)",
+      "eligibility": "【瘋搶雙12】指定會員禮專屬100P購物金(1P可折抵$1)",
       "steps": "內文未確認操作方式",
       "limits": "庫存、名額與完整限制未確認",
       "coupon_code": "",
-      "evidence": "",
-      "evidence_excerpt": "",
-      "body_read": false,
-      "body_note": "無法辨識活動內文（可能為動態頁）",
-      "published_at": null,
-      "first_seen_at": "2026-12-08T08:05:31+08:00",
-      "checked_at": null,
+      "evidence": "【瘋搶雙12】指定會員禮專屬100P購物金(1P可折抵$1)\n有效期限：2026/12/09~2026/12/13\nhttps://i.mopix.cc/Zp3J1q.jpg\n終於等到了 上次拿到是8月\n",
+      "evidence_excerpt": "【瘋搶雙12】指定會員禮專屬100P購物金(1P可折抵$1) 有效期限：2026/12/09~2026/12/13 https://i.mopix.cc/Zp3J1q.jpg 終於等到了 上次拿到是8月",
+      "body_read": true,
+      "body_note": "",
+      "published_at": "2026-12-08T09:52:30+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
+      "checked_at": "2026-12-08T18:53:59+08:00",
       "tags": [
         "其他"
       ],
       "category": "其他",
       "status": "candidate",
       "reasons": [
-        "只取得標題或摘要，未讀到活動內文",
         "折扣幅度或免費條件未獲數字佐證",
         "領取／購買方式未確認",
         "品類尚未確認，暫不因陌生品牌直接排除"
       ],
       "hurdles": [],
-      "end_date": null,
+      "end_date": "2026-12-09",
       "discount": null,
       "discount_label": "折扣尚未確認",
       "ease_label": "待確認",
-      "score": 10,
+      "score": 0,
       "deal_strength": "unknown"
     },
     {
-      "id": "fe8eafedc35604a1",
-      "source_key": "yahoo",
-      "source_name": "Yahoo 購物中心",
-      "source_type": "official",
-      "title": "舒酸定 長效抗敏系列 多元護理*6+深層潔淨*2 $ 599 $1,272 即將售完",
-      "url": "https://tw.buy.yahoo.com/rushbuy?id=8611091",
-      "brand": "Yahoo 購物中心",
-      "summary": "舒酸定 長效抗敏系列 多元護理*6+深層潔淨*2 $ 599 $1,272 即將售完",
-      "benefit": "舒酸定 長效抗敏系列 多元護理*6+深層潔淨*2 $ 599 $1,272 即將售完",
+      "id": "c5679307b2d78e29",
+      "source_key": "news_radar",
+      "source_name": "即時優惠雷達",
+      "source_type": "discovery",
+      "title": "釣魚自動化經營遊戲《FishOmatic》Steam 免費試玩版 1 月 7 日上線 - https://gamelife.tw/",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNdlc3eDNJZG82bU1Tc1lrWmZfaWJwUkM3X0lxbEU1Q015QTljRkMwMU1laEIyOWpSWHh1ZHBvNjdQZ0ZxWURIZWhSSGEwcm5MS2pDV1pXS1l5a25Ld2hCOGRoZkZFWExteHp2SkZGa0tXaGVvWVkwTnpWVUNISFQ5dDNqMkhIWlMyRFBtcHkzSVB4b19IUHpvYVVtOGhPMTIzTy14Q3N3RC0wLTFZX1dDMFFob3NSQ2xLc3lwRFZFbVlxbEM0ZTMyXy01UGs0ZC1ySU80d1UydGtHLU8wOVdKWlhLZmg5OUg5SDJrVEZlbUJSRXpORUU4TVhWMFo5d0JDZWsxcW5BRFhFQ0pSRVd3aHdSOWVHOTF2LXJCYzdoY0JmbzRybGlsZ20zRlNrZWVaVXFXMXFBaHhDU2t6bTFjYi1ybWN4QQ?oc=5",
+      "brand": "即時優惠雷達",
+      "summary": "釣魚自動化經營遊戲《FishOmatic》Steam 免費試玩版 1 月 7 日上線 https://gamelife.tw/",
+      "benefit": "釣魚自動化經營遊戲《FishOmatic》Steam 免費試玩版 1 月 7 日上線 https://gamelife.tw/",
       "eligibility": "內文未列明額外資格；不代表所有人都適用",
       "steps": "內文未確認操作方式",
       "limits": "庫存、名額與完整限制未確認",
       "coupon_code": "",
-      "evidence": "",
-      "evidence_excerpt": "",
+      "evidence": "釣魚自動化經營遊戲《FishOmatic》Steam 免費試玩版 1 月 7 日上線 https://gamelife.tw/",
+      "evidence_excerpt": "釣魚自動化經營遊戲《FishOmatic》Steam 免費試玩版 1 月 7 日上線 https://gamelife.tw/",
       "body_read": false,
-      "body_note": "無法辨識活動內文（可能為動態頁）",
-      "published_at": null,
-      "first_seen_at": "2026-12-08T08:05:31+08:00",
+      "body_note": "新聞索引摘要，尚未讀到原始條款",
+      "published_at": "2026-12-08T09:01:18+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
       "checked_at": null,
       "tags": [
-        "其他"
+        "遊戲娛樂"
       ],
-      "category": "其他",
+      "category": "遊戲娛樂",
       "status": "candidate",
       "reasons": [
         "只取得標題或摘要，未讀到活動內文",
         "折扣幅度或免費條件未獲數字佐證",
-        "領取／購買方式未確認",
-        "品類尚未確認，暫不因陌生品牌直接排除"
+        "領取／購買方式未確認"
       ],
       "hurdles": [],
       "end_date": null,
       "discount": null,
       "discount_label": "折扣尚未確認",
       "ease_label": "待確認",
-      "score": 10,
+      "score": 0,
       "deal_strength": "unknown"
     },
     {
-      "id": "e66f7a76f7909f85",
-      "source_key": "yahoo",
-      "source_name": "Yahoo 購物中心",
-      "source_type": "official",
-      "title": "【亞培】任選-安素原味/香草減甜即飲 HMB升級配方237ml x30入x2箱(成人營養品、補充體力、三重優蛋白) $ 4,376 $5,456 即將售完",
-      "url": "https://tw.buy.yahoo.com/rushbuy?id=11798329",
-      "brand": "Yahoo 購物中心",
-      "summary": "【亞培】任選-安素原味/香草減甜即飲 HMB升級配方237ml x30入x2箱(成人營養品、補充體力、三重優蛋白) $ 4,376 $5,456 即將售完",
-      "benefit": "【亞培】任選-安素原味/香草減甜即飲 HMB升級配方237ml x30入x2箱(成人營養品、補充體力、三重優蛋白) $ 4,376 $5,456 即將售完",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "id": "77c969b85f8aa547",
+      "source_key": "news_radar",
+      "source_name": "即時優惠雷達",
+      "source_type": "discovery",
+      "title": "超商限定優惠！水果盒「憑1卡免費換」限量10萬份 咖啡買7送7 - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9Mc0ZxRFBaUmU0ck5oSnFzYnR2ODl6U05vTWJ6cjNtZ2JCaVEzQ25OazJkMUhjSW5OTkJyUlZTWTdEaGhpUmI4VtIBTEFVX3lxTE84ejJoalBmcVplNGlTMUtXM2tmeWlMSVB5a3ZUdnUwOTRqSkJPN3hadDI3Z1JiR0w5OVBsdWR3VnJwX1hBVlVGRTNtak8?oc=5",
+      "brand": "即時優惠雷達",
+      "summary": "超商限定優惠！水果盒「憑1卡免費換」限量10萬份 咖啡買7送7 三立新聞",
+      "benefit": "超商限定優惠！水果盒「憑1卡免費換」限量10萬份 咖啡買7送7 三立新聞",
+      "eligibility": "超商限定優惠！水果盒「憑1卡免費換」限量10萬份 咖啡買7送7 三立新聞",
       "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
+      "limits": "超商限定優惠！水果盒「憑1卡免費換」限量10萬份 咖啡買7送7 三立新聞",
       "coupon_code": "",
-      "evidence": "",
-      "evidence_excerpt": "",
+      "evidence": "超商限定優惠！水果盒「憑1卡免費換」限量10萬份　咖啡買7送7 三立新聞",
+      "evidence_excerpt": "超商限定優惠！水果盒「憑1卡免費換」限量10萬份 咖啡買7送7 三立新聞",
       "body_read": false,
-      "body_note": "無法辨識活動內文（可能為動態頁）",
-      "published_at": null,
-      "first_seen_at": "2026-12-08T08:05:31+08:00",
+      "body_note": "新聞索引摘要，尚未讀到原始條款",
+      "published_at": "2026-12-08T07:53:59+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
       "checked_at": null,
       "tags": [
-        "其他"
+        "餐飲食品"
       ],
-      "category": "其他",
+      "category": "餐飲食品",
       "status": "candidate",
       "reasons": [
         "只取得標題或摘要，未讀到活動內文",
         "折扣幅度或免費條件未獲數字佐證",
-        "領取／購買方式未確認",
-        "品類尚未確認，暫不因陌生品牌直接排除"
+        "領取／購買方式未確認"
       ],
       "hurdles": [],
       "end_date": null,
       "discount": null,
       "discount_label": "折扣尚未確認",
       "ease_label": "待確認",
-      "score": 10,
-      "deal_strength": "unknown"
-    },
-    {
-      "id": "e3376d2836bab018",
-      "source_key": "yahoo",
-      "source_name": "Yahoo 購物中心",
-      "source_type": "official",
-      "title": "SlimWalk 精選居家美腿壓力褲-3款任選 $ 912 $1,780 商品熱銷中",
-      "url": "https://tw.buy.yahoo.com/rushbuy?id=12375731",
-      "brand": "Yahoo 購物中心",
-      "summary": "SlimWalk 精選居家美腿壓力褲-3款任選 $ 912 $1,780 商品熱銷中",
-      "benefit": "SlimWalk 精選居家美腿壓力褲-3款任選 $ 912 $1,780 商品熱銷中",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "",
-      "evidence_excerpt": "",
-      "body_read": false,
-      "body_note": "無法辨識活動內文（可能為動態頁）",
-      "published_at": null,
-      "first_seen_at": "2026-12-08T08:05:31+08:00",
-      "checked_at": null,
-      "tags": [
-        "其他"
-      ],
-      "category": "其他",
-      "status": "candidate",
-      "reasons": [
-        "只取得標題或摘要，未讀到活動內文",
-        "折扣幅度或免費條件未獲數字佐證",
-        "領取／購買方式未確認",
-        "品類尚未確認，暫不因陌生品牌直接排除"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": null,
-      "discount_label": "折扣尚未確認",
-      "ease_label": "待確認",
-      "score": 10,
-      "deal_strength": "unknown"
-    },
-    {
-      "id": "abaf4c3abefbdc06",
-      "source_key": "yahoo",
-      "source_name": "Yahoo 購物中心",
-      "source_type": "official",
-      "title": "【官方直營】KOSE雪肌精 澄白薏透超能組合(澄白薏透露200mL+澄白薏透凝霜10g) 買1送1 $ 880 $2,300 已搶 83 ％",
-      "url": "https://tw.buy.yahoo.com/rushbuy?id=12030188",
-      "brand": "Yahoo 購物中心",
-      "summary": "【官方直營】KOSE雪肌精 澄白薏透超能組合(澄白薏透露200mL+澄白薏透凝霜10g) 買1送1 $ 880 $2,300 已搶 83 ％",
-      "benefit": "【官方直營】KOSE雪肌精 澄白薏透超能組合(澄白薏透露200mL+澄白薏透凝霜10g) 買1送1 $ 880 $2,300 已搶 83 ％",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "",
-      "evidence_excerpt": "",
-      "body_read": false,
-      "body_note": "無法辨識活動內文（可能為動態頁）",
-      "published_at": null,
-      "first_seen_at": "2026-12-08T08:05:31+08:00",
-      "checked_at": null,
-      "tags": [
-        "其他"
-      ],
-      "category": "其他",
-      "status": "candidate",
-      "reasons": [
-        "只取得標題或摘要，未讀到活動內文",
-        "折扣幅度或免費條件未獲數字佐證",
-        "領取／購買方式未確認",
-        "品類尚未確認，暫不因陌生品牌直接排除"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": null,
-      "discount_label": "折扣尚未確認",
-      "ease_label": "待確認",
-      "score": 10,
+      "score": 0,
       "deal_strength": "unknown"
     },
     {
@@ -19762,7 +20433,7 @@
       "body_note": "",
       "published_at": "2026-12-08T01:44:01+08:00",
       "first_seen_at": "2026-12-08T07:48:43+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
+      "checked_at": "2026-12-08T18:53:59+08:00",
       "tags": [
         "其他"
       ],
@@ -19772,202 +20443,6 @@
         "折扣幅度或免費條件未獲數字佐證",
         "領取／購買方式未確認",
         "品類尚未確認，暫不因陌生品牌直接排除"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": null,
-      "discount_label": "折扣尚未確認",
-      "ease_label": "待確認",
-      "score": 0,
-      "deal_strength": "unknown"
-    },
-    {
-      "id": "09c56484247b11b4",
-      "source_key": "news_radar",
-      "source_name": "即時優惠雷達",
-      "source_type": "discovery",
-      "title": "Trip.com優惠碼》2026/12月最新折扣碼(機票/飯店/體驗行程)、卡優讀者專屬&推薦信用卡總整理｜卡優新聞網 - 卡優新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5UN3NuRGtqR3NVQjVFcGpnOElERGplOUl5RXVLd250RHhyZ2pJa3VHeUVpS3JIVXpka3F2MVJvVFkxc1lLNXl6UjV6cHpsdVJGYU9uQ0VicWM0OHBr?oc=5",
-      "brand": "即時優惠雷達",
-      "summary": "Trip.com優惠碼》2026/12月最新折扣碼(機票/飯店/體驗行程)、卡優讀者專屬&推薦信用卡總整理｜卡優新聞網 卡優新聞網",
-      "benefit": "Trip.com優惠碼》2026/12月最新折扣碼(機票/飯店/體驗行程)、卡優讀者專屬&推薦信用卡總整理｜卡優新聞網 卡優新聞網",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "Trip.com優惠碼》2026/12月最新折扣碼(機票/飯店/體驗行程)、卡優讀者專屬&推薦信用卡總整理｜卡優新聞網 卡優新聞網",
-      "evidence_excerpt": "Trip.com優惠碼》2026/12月最新折扣碼(機票/飯店/體驗行程)、卡優讀者專屬&推薦信用卡總整理｜卡優新聞網 卡優新聞網",
-      "body_read": false,
-      "body_note": "新聞索引摘要，尚未讀到原始條款",
-      "published_at": "2026-12-08T01:10:35+08:00",
-      "first_seen_at": "2026-12-08T07:48:43+08:00",
-      "checked_at": null,
-      "tags": [
-        "金融支付"
-      ],
-      "category": "金融支付",
-      "status": "candidate",
-      "reasons": [
-        "只取得標題或摘要，未讀到活動內文",
-        "折扣幅度或免費條件未獲數字佐證",
-        "領取／購買方式未確認"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": null,
-      "discount_label": "折扣尚未確認",
-      "ease_label": "待確認",
-      "score": 0,
-      "deal_strength": "unknown"
-    },
-    {
-      "id": "a384e11e3028e8be",
-      "source_key": "news_radar",
-      "source_name": "即時優惠雷達",
-      "source_type": "discovery",
-      "title": "黑色幽默物理解謎《DEAD COPIES》公開新預告 Steam 免費試玩版 12 月 17 日推出 - Ludens Media",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42d3FWUmxEQkhwOThnTnBkYmZ3UnBQYmJBZnNRUjdSNno2S1F6LUo4dXFyV3BVYmxZM3p4QlZfWkMyRW1ZV19LRWJvNWxLbGpKaVZPTE9iOTRQRkpSMzVfSzRCNU5pbkN5TE9kaUxsZUlsMXp0ZU5jSkFxVnVKZ1E?oc=5",
-      "brand": "即時優惠雷達",
-      "summary": "黑色幽默物理解謎《DEAD COPIES》公開新預告 Steam 免費試玩版 12 月 17 日推出 Ludens Media",
-      "benefit": "黑色幽默物理解謎《DEAD COPIES》公開新預告 Steam 免費試玩版 12 月 17 日推出 Ludens Media",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "黑色幽默物理解謎《DEAD COPIES》公開新預告 Steam 免費試玩版 12 月 17 日推出 Ludens Media",
-      "evidence_excerpt": "黑色幽默物理解謎《DEAD COPIES》公開新預告 Steam 免費試玩版 12 月 17 日推出 Ludens Media",
-      "body_read": false,
-      "body_note": "新聞索引摘要，尚未讀到原始條款",
-      "published_at": "2026-12-08T00:25:00+08:00",
-      "first_seen_at": "2026-12-08T07:48:43+08:00",
-      "checked_at": null,
-      "tags": [
-        "遊戲娛樂"
-      ],
-      "category": "遊戲娛樂",
-      "status": "candidate",
-      "reasons": [
-        "只取得標題或摘要，未讀到活動內文",
-        "折扣幅度或免費條件未獲數字佐證",
-        "領取／購買方式未確認"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": null,
-      "discount_label": "折扣尚未確認",
-      "ease_label": "待確認",
-      "score": 0,
-      "deal_strength": "unknown"
-    },
-    {
-      "id": "d218c0bcc3064037",
-      "source_key": "news_radar",
-      "source_name": "即時優惠雷達",
-      "source_type": "discovery",
-      "title": "傑昇通信同步下殺三星 三星 S26 (12G/256G) 特價只要 $25,990 元！(12/7~12/9) - ePrice.TW",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE55Zm9hLUpZamk2WERpNVBaWkFMX0NuTXEyNlNiVkJsUUJLOW9OTlQ0VGlBcGR2VVZ0Z1NoT21KRkhQRTRFRDRJd2tIaHNRQjdLUjFrVmJna09HWm5PcHdF?oc=5",
-      "brand": "即時優惠雷達",
-      "summary": "傑昇通信同步下殺三星 三星 S26 (12G/256G) 特價只要 $25,990 元！(12/7~12/9) ePrice.TW",
-      "benefit": "傑昇通信同步下殺三星 三星 S26 (12G/256G) 特價只要 $25,990 元！(12/7~12/9) ePrice.TW",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "傑昇通信同步下殺三星 三星 S26 (12G/256G) 特價只要 $25,990 元！(12/7~12/9) ePrice.TW",
-      "evidence_excerpt": "傑昇通信同步下殺三星 三星 S26 (12G/256G) 特價只要 $25,990 元！(12/7~12/9) ePrice.TW",
-      "body_read": false,
-      "body_note": "新聞索引摘要，尚未讀到原始條款",
-      "published_at": "2026-12-07T17:33:00+08:00",
-      "first_seen_at": "2026-12-08T07:48:43+08:00",
-      "checked_at": null,
-      "tags": [
-        "其他"
-      ],
-      "category": "其他",
-      "status": "candidate",
-      "reasons": [
-        "只取得標題或摘要，未讀到活動內文",
-        "折扣幅度或免費條件未獲數字佐證",
-        "領取／購買方式未確認",
-        "品類尚未確認，暫不因陌生品牌直接排除"
-      ],
-      "hurdles": [],
-      "end_date": "2026-12-09",
-      "discount": null,
-      "discount_label": "折扣尚未確認",
-      "ease_label": "待確認",
-      "score": 0,
-      "deal_strength": "unknown"
-    },
-    {
-      "id": "6acdb7688fdd001a",
-      "source_key": "news_radar",
-      "source_name": "即時優惠雷達",
-      "source_type": "discovery",
-      "title": "《戰雙帕彌什》七週年版本12/17 登場！S 級卡俄斯參戰、簽到送24 抽、首儲升級三倍- 遊戲新聞 - PChome Online 新聞",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWl9MLWNVYjQtU2ljQjFBclhsUUlPcWlQNFg5RTNUQmtoRW1CR2dGM1lPS3VOVXlSWTVoNkFFZlVuRkVWM0xFYldQa0g1MVhOUFlwN2NYWHZXSlpERGs0Sm1Ed3h6SWR6MHN0OE1iODk2VnVETmlZZVdWWUxweTN3Q3RrdWY1UFJF?oc=5",
-      "brand": "即時優惠雷達",
-      "summary": "《戰雙帕彌什》七週年版本12/17 登場！S 級卡俄斯參戰、簽到送24 抽、首儲升級三倍- 遊戲新聞 PChome Online 新聞",
-      "benefit": "《戰雙帕彌什》七週年版本12/17 登場！S 級卡俄斯參戰、簽到送24 抽、首儲升級三倍- 遊戲新聞 - PChome Online 新聞",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "《戰雙帕彌什》七週年版本12/17 登場！S 級卡俄斯參戰、簽到送24 抽、首儲升級三倍- 遊戲新聞 PChome Online 新聞",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "《戰雙帕彌什》七週年版本12/17 登場！S 級卡俄斯參戰、簽到送24 抽、首儲升級三倍- 遊戲新聞 PChome Online 新聞",
-      "evidence_excerpt": "《戰雙帕彌什》七週年版本12/17 登場！S 級卡俄斯參戰、簽到送24 抽、首儲升級三倍- 遊戲新聞 PChome Online 新聞",
-      "body_read": false,
-      "body_note": "新聞索引摘要，尚未讀到原始條款",
-      "published_at": "2026-12-07T17:08:44+08:00",
-      "first_seen_at": "2026-12-08T07:48:43+08:00",
-      "checked_at": null,
-      "tags": [
-        "遊戲娛樂",
-        "任務"
-      ],
-      "category": "遊戲娛樂",
-      "status": "candidate",
-      "reasons": [
-        "只取得標題或摘要，未讀到活動內文",
-        "折扣幅度或免費條件未獲數字佐證"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": null,
-      "discount_label": "折扣尚未確認",
-      "ease_label": "待確認",
-      "score": 0,
-      "deal_strength": "unknown"
-    },
-    {
-      "id": "f68f513817bc84fa",
-      "source_key": "news_radar",
-      "source_name": "即時優惠雷達",
-      "source_type": "discovery",
-      "title": "拯救虛弱的太陽！療癒系增量遊戲《Leaf to Sun》免費試玩版登上 Steam 平台 - GNN 新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PcjFmMF8wT1l6elJydTI0RE9jNGpXWTR6MnM4RzhfQ2c4bVg5cXBZbFVTeVdrZV9FYUV5bjQ5cE5RRGdsV3QzUE5FYUdwMUYxZHlBUFIzcVQ?oc=5",
-      "brand": "即時優惠雷達",
-      "summary": "拯救虛弱的太陽！療癒系增量遊戲《Leaf to Sun》免費試玩版登上 Steam 平台 GNN 新聞網",
-      "benefit": "拯救虛弱的太陽！療癒系增量遊戲《Leaf to Sun》免費試玩版登上 Steam 平台 GNN 新聞網",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "拯救虛弱的太陽！療癒系增量遊戲《Leaf to Sun》免費試玩版登上 Steam 平台 GNN 新聞網",
-      "evidence_excerpt": "拯救虛弱的太陽！療癒系增量遊戲《Leaf to Sun》免費試玩版登上 Steam 平台 GNN 新聞網",
-      "body_read": false,
-      "body_note": "新聞索引摘要，尚未讀到原始條款",
-      "published_at": "2026-12-07T16:51:32+08:00",
-      "first_seen_at": "2026-12-08T07:48:43+08:00",
-      "checked_at": null,
-      "tags": [
-        "遊戲娛樂"
-      ],
-      "category": "遊戲娛樂",
-      "status": "candidate",
-      "reasons": [
-        "只取得標題或摘要，未讀到活動內文",
-        "折扣幅度或免費條件未獲數字佐證",
-        "領取／購買方式未確認"
       ],
       "hurdles": [],
       "end_date": null,
@@ -19996,84 +20471,6 @@
       "body_read": false,
       "body_note": "新聞索引摘要，尚未讀到原始條款",
       "published_at": "2026-12-07T16:05:50+08:00",
-      "first_seen_at": "2026-12-08T07:48:43+08:00",
-      "checked_at": null,
-      "tags": [
-        "遊戲娛樂"
-      ],
-      "category": "遊戲娛樂",
-      "status": "candidate",
-      "reasons": [
-        "只取得標題或摘要，未讀到活動內文",
-        "折扣幅度或免費條件未獲數字佐證",
-        "領取／購買方式未確認"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": null,
-      "discount_label": "折扣尚未確認",
-      "ease_label": "待確認",
-      "score": 0,
-      "deal_strength": "unknown"
-    },
-    {
-      "id": "61d02dcedef8e220",
-      "source_key": "news_radar",
-      "source_name": "即時優惠雷達",
-      "source_type": "discovery",
-      "title": "《魔物獵人 荒野》加1元就能買齊《世界》《崛起》 卡普空Steam三款特賣包衝銷量 - 4Gamers",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMWxPQUJoZGhLVTJoelJOWmhBZUpvNzFxWVhqZHh5b0s1ZGdseEZVWlo5S1ZmVnZ5aHlvYy1hYURTQkEzR05uMWQtMWdmZ3VNYmJsX05LcnlRYzNFUmEyQWRNa24xWThUTVAtcHNvbDVsa1FGTURZUk9FSmo3SzdBOVFXd0JvcWNVN1F4cktJd2xRZzNqZGtTNDFxb3NnbFEwSDkydU5vOE5oUUxJTFhhd3dFMWd2SDNUMy1yRlVCNHMwSzdWLXZWSHpRY016cjM4NnR6SGNEQ0VfWFN5UkNtS0UtVEU0TDd4NlZtLU1Ybk9Wdw?oc=5",
-      "brand": "即時優惠雷達",
-      "summary": "《魔物獵人 荒野》加1元就能買齊《世界》《崛起》 卡普空Steam三款特賣包衝銷量 4Gamers",
-      "benefit": "《魔物獵人 荒野》加1元就能買齊《世界》《崛起》 卡普空Steam三款特賣包衝銷量 - 4Gamers",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "《魔物獵人 荒野》加1元就能買齊《世界》《崛起》 卡普空Steam三款特賣包衝銷量 4Gamers",
-      "evidence_excerpt": "《魔物獵人 荒野》加1元就能買齊《世界》《崛起》 卡普空Steam三款特賣包衝銷量 4Gamers",
-      "body_read": false,
-      "body_note": "新聞索引摘要，尚未讀到原始條款",
-      "published_at": "2026-12-07T15:44:26+08:00",
-      "first_seen_at": "2026-12-07T16:01:36+08:00",
-      "checked_at": null,
-      "tags": [
-        "遊戲娛樂"
-      ],
-      "category": "遊戲娛樂",
-      "status": "candidate",
-      "reasons": [
-        "只取得標題或摘要，未讀到活動內文",
-        "折扣幅度或免費條件未獲數字佐證",
-        "領取／購買方式未確認"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": null,
-      "discount_label": "折扣尚未確認",
-      "ease_label": "待確認",
-      "score": 0,
-      "deal_strength": "unknown"
-    },
-    {
-      "id": "bbc21d666f2b69ea",
-      "source_key": "news_radar",
-      "source_name": "即時優惠雷達",
-      "source_type": "discovery",
-      "title": "多買2款遊戲竟只要1元！Steam《魔物獵人》組合包特價驚呆玩家 比單買《荒野》還划算 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiggRBVV95cUxQRUl0M2Q2eEZ2VjVDdkljNTNhc28xNUpOS0d3SE9WSjFNRDFJZ3BOVDlXUkNwOWRUbmRKOGhaWWppOS0zZXMtZjd0RTgxQ01EdDV2RGVPcTB3QmsweVFwemxBZ0dzWlpFVTdnQkdMM1R4b2EwNkN6YURsT3gzM1kzZ244dVV0MTJHYlVjVG5WcVlqNHB6UkVzTkpfOUR0ZDYybGJOTi1tWnV2ZmZ1YmpqQjJkOG5RSk9Fb05BQUZsak93WkQ3cUF2SnFzeUdBZ3hMZVkyMmt3NGdfUENWTFJ3cG90UmJTSmpTcklCX3Z4ZGx4SXAyS0pXSVdOYy05NllkaEMtVWhGUnVzc0hzYUlRRlppTjByV0Fkck9oNDk0aFdnOURwVHJNWW9aY3VqeEhPcUo0SFQxRENscjlYaXBrVUd2Yk9kRXJobGJ2TmRzYnJLdkR2clNiSXhNRXdUdktXNVlSQTVScFA2Y05xQkFzSHZYUzBjdEUyc2pQSUw4SHZIaDlNemhqOVNPb0xXbmNtQjlXZ3laTWxHUHFCZDdWZkViWUtWX2pZcFFoZTRSbXlBVml6VUxLc211ZG8tanQxYUpQNkxmYWQxSTZFdWV4SHp1MExkUVZGcV9GMmNFclk1VlBROVpFaVpkbHBtU0Jvbzl4ZDhycy15bWloUW1QV0dB?oc=5",
-      "brand": "即時優惠雷達",
-      "summary": "多買2款遊戲竟只要1元！Steam《魔物獵人》組合包特價驚呆玩家 比單買《荒野》還划算 Yahoo新聞",
-      "benefit": "多買2款遊戲竟只要1元！Steam《魔物獵人》組合包特價驚呆玩家 比單買《荒野》還划算 Yahoo新聞",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "多買2款遊戲竟只要1元！Steam《魔物獵人》組合包特價驚呆玩家 比單買《荒野》還划算 Yahoo新聞",
-      "evidence_excerpt": "多買2款遊戲竟只要1元！Steam《魔物獵人》組合包特價驚呆玩家 比單買《荒野》還划算 Yahoo新聞",
-      "body_read": false,
-      "body_note": "新聞索引摘要，尚未讀到原始條款",
-      "published_at": "2026-12-07T14:49:11+08:00",
       "first_seen_at": "2026-12-08T07:48:43+08:00",
       "checked_at": null,
       "tags": [
@@ -20135,12 +20532,12 @@
       "deal_strength": "unknown"
     },
     {
-      "id": "d5b09d8388ba17cc",
+      "id": "3c6c7d47b7890af9",
       "source_key": "news_radar",
       "source_name": "即時優惠雷達",
       "source_type": "discovery",
       "title": "聖誕節遊戲特價懶人包！Steam、PS5、Epic大亂鬥 低價神作別錯過 - NOWnews今日新聞",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zN0dnNndXTDB3RjkwQ1RENW9HLXB2ZV83RGRjQ1VHQVFjWlpqejNqVFdUVElLUDZnbVk3RkRNX3JPTG9nTzF2MU9PTVpVdlZpaFHSAVJBVV95cUxNMzdHZzZ3V0wwd0Y5MENURDVvRy1wdmVfN0RkY0NVR0FRY1paanozalRXVFRJS1A2Z21ZN0ZETV9yT0xvZ08xdjFPT01aVXZWaWhR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvVmpEMTlfOVEyMHlkc1MwalVSdzIzbU5nRjNrS0tiM2RxT0xUYzFWaHdEYTZjSk11S3pPdXRjbDNWZlJLcUtrbTlsNDnSAVJBVV95cUxNMzdHZzZ3V0wwd0Y5MENURDVvRy1wdmVfN0RkY0NVR0FRY1paanozalRXVFRJS1A2Z21ZN0ZETV9yT0xvZ08xdjFPT01aVXZWaWhR?oc=5",
       "brand": "即時優惠雷達",
       "summary": "聖誕節遊戲特價懶人包！Steam、PS5、Epic大亂鬥 低價神作別錯過 NOWnews今日新聞",
       "benefit": "聖誕節遊戲特價懶人包！Steam、PS5、Epic大亂鬥 低價神作別錯過 NOWnews今日新聞",
@@ -20153,7 +20550,7 @@
       "body_read": false,
       "body_note": "新聞索引摘要，尚未讀到原始條款",
       "published_at": "2026-12-07T12:46:14+08:00",
-      "first_seen_at": "2026-12-07T16:01:36+08:00",
+      "first_seen_at": "2026-12-08T18:53:59+08:00",
       "checked_at": null,
       "tags": [
         "遊戲娛樂"
@@ -20164,205 +20561,6 @@
         "只取得標題或摘要，未讀到活動內文",
         "折扣幅度或免費條件未獲數字佐證",
         "領取／購買方式未確認"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": null,
-      "discount_label": "折扣尚未確認",
-      "ease_label": "待確認",
-      "score": 0,
-      "deal_strength": "unknown"
-    },
-    {
-      "id": "91602a09eb39eaa1",
-      "source_key": "news_radar",
-      "source_name": "即時優惠雷達",
-      "source_type": "discovery",
-      "title": "「豊島拉麵」首店明天開幕送小菜 5款湯頭每碗190元起 - ETtoday旅遊雲",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1QSnZJNkNZd0VjaXR6YjlXaHN0djNuZU9taUFoMl9JTXh6Z0VYRFJ5NzBhX0ZVVW8xdmFVeDMyTVZYUHdvQW9MTm9VSmpHa2hxQVJzRFM4aTV1Z9IBT0FVX3lxTE83TlI0eC10S2t0NTgxbGJYY1JRZ1lYZjh3X1UzUHI2YUJudFFzTHJ4ak5aREV5eVFieE45akY0bk5GWmV6cFh3MkFOaHFKU28?oc=5",
-      "brand": "即時優惠雷達",
-      "summary": "「豊島拉麵」首店明天開幕送小菜 5款湯頭每碗190元起 ETtoday旅遊雲",
-      "benefit": "「豊島拉麵」首店明天開幕送小菜 5款湯頭每碗190元起 - ETtoday旅遊雲",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "「豊島拉麵」首店明天開幕送小菜　5款湯頭每碗190元起 ETtoday旅遊雲",
-      "evidence_excerpt": "「豊島拉麵」首店明天開幕送小菜 5款湯頭每碗190元起 ETtoday旅遊雲",
-      "body_read": false,
-      "body_note": "新聞索引摘要，尚未讀到原始條款",
-      "published_at": "2026-12-07T12:41:00+08:00",
-      "first_seen_at": "2026-12-07T16:01:36+08:00",
-      "checked_at": null,
-      "tags": [
-        "其他"
-      ],
-      "category": "其他",
-      "status": "candidate",
-      "reasons": [
-        "只取得標題或摘要，未讀到活動內文",
-        "折扣幅度或免費條件未獲數字佐證",
-        "領取／購買方式未確認",
-        "品類尚未確認，暫不因陌生品牌直接排除"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": null,
-      "discount_label": "折扣尚未確認",
-      "ease_label": "待確認",
-      "score": 0,
-      "deal_strength": "unknown"
-    },
-    {
-      "id": "a79d80d3d879572a",
-      "source_key": "news_radar",
-      "source_name": "即時優惠雷達",
-      "source_type": "discovery",
-      "title": "台股持續失守4萬點！國家隊單週護盤4.6億也難救、00406A爆量下殺85萬張「這檔反一」狂漲3% - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMivwNBVV95cUxPdHFGQUJMYk5CWVlsY3pORVdfV1kyeWdxdThHQXk4bS1XUFZacEw3NDdJRm4yeTY2czBieFNoSXdxY19haXppMlA4YVJiVmU3aGlzcDdnUnp1WjBUU1FzUjlON3puZHNONElRQlhNZTdNX3EtczYxSk9tbklIODZJSVViRVVYdngzZ3JfMmRoME1OZVhnRV8xTDBuVUpDVmw4US1abzdnY2kwWHlnNUNTQVlqY3ZMbkR6ekV1T0ZwOXVVajNNZjhUbjlRSkFnS3pSTEJrVWEydUxGd296U3BEVjV4UWYzVzVXRTQ2OXJ0UURhMWZVeFlGazhmWFNJS1R2OFhmM29QUDVvbnZCMDhZaXBWdzhSaWlhcXJ1UU8xUUp1WGs1RzRtYktRU3ppVVhyNW00MHh0QkJvblFRQ3VhZi1xaHhwYWl3RHRRWlJpd19ZRWc4alp4d2phdXNLd05ObnJ2b2RNSkNxRzlsMVhzN3NmTlZnOVRFbzZIZ29XNWY5TWd2UEVLNWRrYXNZUVVPQ0VXR1h6dU01bGpyTlo3Q2piODNWQ0lVbS10cFlqWWoyR1lwS01jOUpyQlg2ZzA?oc=5",
-      "brand": "即時優惠雷達",
-      "summary": "台股持續失守4萬點！國家隊單週護盤4.6億也難救、00406A爆量下殺85萬張「這檔反一」狂漲3% Yahoo股市",
-      "benefit": "台股持續失守4萬點！國家隊單週護盤4.6億也難救、00406A爆量下殺85萬張「這檔反一」狂漲3% - Yahoo股市",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "台股持續失守4萬點！國家隊單週護盤4.6億也難救、00406A爆量下殺85萬張「這檔反一」狂漲3% Yahoo股市",
-      "evidence_excerpt": "台股持續失守4萬點！國家隊單週護盤4.6億也難救、00406A爆量下殺85萬張「這檔反一」狂漲3% Yahoo股市",
-      "body_read": false,
-      "body_note": "新聞索引摘要，尚未讀到原始條款",
-      "published_at": "2026-12-07T12:03:24+08:00",
-      "first_seen_at": "2026-12-07T16:01:36+08:00",
-      "checked_at": null,
-      "tags": [
-        "其他"
-      ],
-      "category": "其他",
-      "status": "candidate",
-      "reasons": [
-        "只取得標題或摘要，未讀到活動內文",
-        "折扣幅度或免費條件未獲數字佐證",
-        "領取／購買方式未確認",
-        "品類尚未確認，暫不因陌生品牌直接排除"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": null,
-      "discount_label": "折扣尚未確認",
-      "ease_label": "待確認",
-      "score": 0,
-      "deal_strength": "unknown"
-    },
-    {
-      "id": "7919b70315f576cc",
-      "source_key": "news_radar",
-      "source_name": "即時優惠雷達",
-      "source_type": "discovery",
-      "title": "全家「咖啡買1送1」12/7開賣，限時3天大杯美式、冰磚拿鐵、黑糖QQ撞奶飲品優惠一次看！ - Cosmopolitan",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUkRfcUZmeVhLc1luS2FzZW9qQjNSR2RiWVNKR1dGVUFVU3Ztckk1cE5tYjBIWjZzUFpqSnVySkw5ZEVEaDduVnZLSlFjS3docTMtNnA5cGs3ZWJhOXhKUDd2dDc5OThxU1hUQktTOGZaVnl5ZXN5eTZCTWNoakRoOUZpRFB5Zw?oc=5",
-      "brand": "即時優惠雷達",
-      "summary": "全家「咖啡買1送1」12/7開賣，限時3天大杯美式、冰磚拿鐵、黑糖QQ撞奶飲品優惠一次看！ Cosmopolitan",
-      "benefit": "全家「咖啡買1送1」12/7開賣，限時3天大杯美式、冰磚拿鐵、黑糖QQ撞奶飲品優惠一次看！ - Cosmopolitan",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "全家「咖啡買1送1」12/7開賣，限時3天大杯美式、冰磚拿鐵、黑糖QQ撞奶飲品優惠一次看！ Cosmopolitan",
-      "evidence_excerpt": "全家「咖啡買1送1」12/7開賣，限時3天大杯美式、冰磚拿鐵、黑糖QQ撞奶飲品優惠一次看！ Cosmopolitan",
-      "body_read": false,
-      "body_note": "新聞索引摘要，尚未讀到原始條款",
-      "published_at": "2026-12-07T11:50:43+08:00",
-      "first_seen_at": "2026-12-07T16:01:36+08:00",
-      "checked_at": null,
-      "tags": [
-        "餐飲食品"
-      ],
-      "category": "餐飲食品",
-      "status": "candidate",
-      "reasons": [
-        "只取得標題或摘要，未讀到活動內文",
-        "折扣幅度或免費條件未獲數字佐證",
-        "領取／購買方式未確認"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": null,
-      "discount_label": "折扣尚未確認",
-      "ease_label": "待確認",
-      "score": 0,
-      "deal_strength": "unknown"
-    },
-    {
-      "id": "9b2c4efa488eba36",
-      "source_key": "news_radar",
-      "source_name": "即時優惠雷達",
-      "source_type": "discovery",
-      "title": "〈台股開盤〉台股開盤受輝達影響一度下殺逾2000點 指數失守3萬9千點大關 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HczBTUElPWU9rS2ZUNkQzbnc3RFNxdDN0OE1DajFTVVIxY1RYczd0VG90S2hTSDdLb1ZCTUxuSTNOSV8xdkcyek9KWGNxczQ?oc=5",
-      "brand": "即時優惠雷達",
-      "summary": "〈台股開盤〉台股開盤受輝達影響一度下殺逾2000點 指數失守3萬9千點大關 鉅亨網",
-      "benefit": "〈台股開盤〉台股開盤受輝達影響一度下殺逾2000點 指數失守3萬9千點大關 - 鉅亨網",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "〈台股開盤〉台股開盤受輝達影響一度下殺逾2000點 指數失守3萬9千點大關 鉅亨網",
-      "evidence_excerpt": "〈台股開盤〉台股開盤受輝達影響一度下殺逾2000點 指數失守3萬9千點大關 鉅亨網",
-      "body_read": false,
-      "body_note": "新聞索引摘要，尚未讀到原始條款",
-      "published_at": "2026-12-07T10:27:33+08:00",
-      "first_seen_at": "2026-12-07T16:01:36+08:00",
-      "checked_at": null,
-      "tags": [
-        "其他"
-      ],
-      "category": "其他",
-      "status": "candidate",
-      "reasons": [
-        "只取得標題或摘要，未讀到活動內文",
-        "折扣幅度或免費條件未獲數字佐證",
-        "領取／購買方式未確認",
-        "品類尚未確認，暫不因陌生品牌直接排除"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": null,
-      "discount_label": "折扣尚未確認",
-      "ease_label": "待確認",
-      "score": 0,
-      "deal_strength": "unknown"
-    },
-    {
-      "id": "6d1db0fcae66ae5c",
-      "source_key": "news_radar",
-      "source_name": "即時優惠雷達",
-      "source_type": "discovery",
-      "title": "〈台股開盤〉台股開盤受輝達影響一度下殺逾2000點 指數失守3萬9千點大關 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9xSzBlVktFOHh6WldMaHVTZ3JmaE01MUprdjFnRENNLWthREk5ajhfRVZyNzNONUtjUnVMQjZkZlhjN21KdGF1NEdHQ0FubXBmd3BudXRkeWpacmVOYnZIRnVWb3U3UQ?oc=5",
-      "brand": "即時優惠雷達",
-      "summary": "〈台股開盤〉台股開盤受輝達影響一度下殺逾2000點 指數失守3萬9千點大關 TradingView",
-      "benefit": "〈台股開盤〉台股開盤受輝達影響一度下殺逾2000點 指數失守3萬9千點大關 - TradingView",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "〈台股開盤〉台股開盤受輝達影響一度下殺逾2000點 指數失守3萬9千點大關 TradingView",
-      "evidence_excerpt": "〈台股開盤〉台股開盤受輝達影響一度下殺逾2000點 指數失守3萬9千點大關 TradingView",
-      "body_read": false,
-      "body_note": "新聞索引摘要，尚未讀到原始條款",
-      "published_at": "2026-12-07T10:27:00+08:00",
-      "first_seen_at": "2026-12-07T16:01:36+08:00",
-      "checked_at": null,
-      "tags": [
-        "其他"
-      ],
-      "category": "其他",
-      "status": "candidate",
-      "reasons": [
-        "只取得標題或摘要，未讀到活動內文",
-        "折扣幅度或免費條件未獲數字佐證",
-        "領取／購買方式未確認",
-        "品類尚未確認，暫不因陌生品牌直接排除"
       ],
       "hurdles": [],
       "end_date": null,
@@ -20392,7 +20590,7 @@
       "body_note": "",
       "published_at": "2026-12-07T10:24:13+08:00",
       "first_seen_at": "2026-12-07T16:01:36+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
+      "checked_at": "2026-12-08T18:53:59+08:00",
       "tags": [
         "其他"
       ],
@@ -20412,65 +20610,25 @@
       "deal_strength": "unknown"
     },
     {
-      "id": "8bbae6c3fdffcf56",
+      "id": "e0c0fe8a0af68c98",
       "source_key": "news_radar",
       "source_name": "即時優惠雷達",
       "source_type": "discovery",
-      "title": "好市多黑五購物節》2026 首次連辦14天，優惠商品搶先看！ - 卡優新聞網",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvMjBPZzRLa2s0TXByQXJZa1dtck1QS3M5NDhsbDA2OXJ1UXY1ZThKd0JsQlVwdXpHRUdwdmdhRkp0R29yQW1sZEFNd1ZyZ2JlWUxmaVVIRzltNDlN?oc=5",
+      "title": "2026好市多黑五》每日優惠商品、入場時間、黑鑽卡回饋一次看 - 商業周刊",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vUC1uUzZJN0FXNEh1UGZpcmFYbUZhM3hSMWR4bjhiaThvbE95a0o4eEFTS0tGc2UwYnNydmxRRERrM2ozc1pzRUNrWExKcjM4b1gtSk9UTWpWdlpNdGlfQWpR?oc=5",
       "brand": "即時優惠雷達",
-      "summary": "好市多黑五購物節》2026 首次連辦14天，優惠商品搶先看！ 卡優新聞網",
-      "benefit": "好市多黑五購物節》2026 首次連辦14天，優惠商品搶先看！ - 卡優新聞網",
+      "summary": "2026好市多黑五》每日優惠商品、入場時間、黑鑽卡回饋一次看 商業周刊",
+      "benefit": "2026好市多黑五》每日優惠商品、入場時間、黑鑽卡回饋一次看 商業周刊",
       "eligibility": "內文未列明額外資格；不代表所有人都適用",
       "steps": "內文未確認操作方式",
       "limits": "庫存、名額與完整限制未確認",
       "coupon_code": "",
-      "evidence": "好市多黑五購物節》2026 首次連辦14天，優惠商品搶先看！ 卡優新聞網",
-      "evidence_excerpt": "好市多黑五購物節》2026 首次連辦14天，優惠商品搶先看！ 卡優新聞網",
+      "evidence": "2026好市多黑五》每日優惠商品、入場時間、黑鑽卡回饋一次看 商業周刊",
+      "evidence_excerpt": "2026好市多黑五》每日優惠商品、入場時間、黑鑽卡回饋一次看 商業周刊",
       "body_read": false,
       "body_note": "新聞索引摘要，尚未讀到原始條款",
       "published_at": "2026-12-06T16:00:00+08:00",
-      "first_seen_at": "2026-12-06T02:46:00+08:00",
-      "checked_at": null,
-      "tags": [
-        "其他"
-      ],
-      "category": "其他",
-      "status": "candidate",
-      "reasons": [
-        "只取得標題或摘要，未讀到活動內文",
-        "折扣幅度或免費條件未獲數字佐證",
-        "領取／購買方式未確認",
-        "品類尚未確認，暫不因陌生品牌直接排除"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": null,
-      "discount_label": "折扣尚未確認",
-      "ease_label": "待確認",
-      "score": 0,
-      "deal_strength": "unknown"
-    },
-    {
-      "id": "c28c8e06864d1c42",
-      "source_key": "news_radar",
-      "source_name": "即時優惠雷達",
-      "source_type": "discovery",
-      "title": "2026好市多黑五優惠商品》12/6清單更新！入場時間與限購規則 - TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE94OXpjMjRnMTJpdG1INDlQWHZxSzB0UW9BV3doRkd2NEhzRW5OdkpOcy1IdjJ3UU96blo4Vm9Md3NDOFpWSGtsemVkbUdEUQ?oc=5",
-      "brand": "即時優惠雷達",
-      "summary": "2026好市多黑五優惠商品》12/6清單更新！入場時間與限購規則 TVBS新聞",
-      "benefit": "2026好市多黑五優惠商品》12/6清單更新！入場時間與限購規則 - TVBS新聞",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "2026好市多黑五優惠商品》12/6清單更新！入場時間與限購規則 TVBS新聞",
-      "evidence_excerpt": "2026好市多黑五優惠商品》12/6清單更新！入場時間與限購規則 TVBS新聞",
-      "body_read": false,
-      "body_note": "新聞索引摘要，尚未讀到原始條款",
-      "published_at": "2026-12-06T08:18:00+08:00",
-      "first_seen_at": "2026-11-19T02:50:00+08:00",
+      "first_seen_at": "2026-12-03T08:05:31+08:00",
       "checked_at": null,
       "tags": [
         "其他"
@@ -20493,36 +20651,35 @@
       "deal_strength": "unknown"
     },
     {
-      "id": "f7f39462375f11de",
+      "id": "4645c660c94a9bc2",
       "source_key": "news_radar",
       "source_name": "即時優惠雷達",
       "source_type": "discovery",
-      "title": "五省級／好市多黑五明最後一天 超過700項超狂優惠一次看 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxNWGhxcDJSTTQzWktGZTRkRzJTcHdBUFNyV0ZEamFyNFZjdWZhc3NqYmlHczlFSkxQQXBVbkNQNkNQSDNVdU9iQjJlazh5MzExWUJtOE5OUGt3ckNpQU9DTWxLN2taYVAzaUZKOWd2TEFvTkVvZFZkNlItWVB0V2FISnZyUFduNXNpdzZqMEk0NHZod1Q5bENjSW1OWHNwQ0d1U0Jrc2k2aTJmSURuYUFUVDdQWF91YWJ0NF8wY3pLSUE5Sm4zOFRBQktzekFnSFZCSnNFMm5JUGFtVkJBOVB5N3RQQ3RtLU1jZ0l3Qm9aYlNIX1pzRU5YYWJSaTlVdlI4ZHkzc0FoU3pVNTY2SnRJY1dLTkN3dVRhSkNLeWxSQ3BpR2VYaWJRbGkwM042ZDZLY01qME5iRHc4V1NkYnkzUmVVZjd1a3hXSk9PU19VVURaOHhySzdoVg?oc=5",
+      "title": "壽司郎DIGIRO門市新增高雄夢時代店 生鮭魚3貫特價60元 - ETtoday旅遊雲",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5NTzBQY1RMb3ZEUDlzbkxnTnA3U3EzUnNRZDloaVBYMVdDRGRDdlpuZHNVcHRRR1FnX2FfZGYxZU9ndjVYdEl2a3lFSldmTlNMX1lGY25FaVB6QdIBT0FVX3lxTE1tdzF1UFNYYTYyM0dXUDlTTUdIREo2ZFVrUWFERC1VNE1GbnRTc0lZNXJhUXZxaVUyUG9oNzZMZWY2eUt1Z0VGZVN1THppOU0?oc=5",
       "brand": "即時優惠雷達",
-      "summary": "五省級／好市多黑五明最後一天 超過700項超狂優惠一次看 Yahoo新聞",
-      "benefit": "五省級／好市多黑五明最後一天 超過700項超狂優惠一次看 - Yahoo新聞",
+      "summary": "壽司郎DIGIRO門市新增高雄夢時代店 生鮭魚3貫特價60元 ETtoday旅遊雲",
+      "benefit": "壽司郎DIGIRO門市新增高雄夢時代店 生鮭魚3貫特價60元 ETtoday旅遊雲",
       "eligibility": "內文未列明額外資格；不代表所有人都適用",
       "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
+      "limits": "壽司郎DIGIRO門市新增高雄夢時代店 生鮭魚3貫特價60元 ETtoday旅遊雲",
       "coupon_code": "",
-      "evidence": "五省級／好市多黑五明最後一天 超過700項超狂優惠一次看 Yahoo新聞",
-      "evidence_excerpt": "五省級／好市多黑五明最後一天 超過700項超狂優惠一次看 Yahoo新聞",
+      "evidence": "壽司郎DIGIRO門市新增高雄夢時代店 　生鮭魚3貫特價60元 ETtoday旅遊雲",
+      "evidence_excerpt": "壽司郎DIGIRO門市新增高雄夢時代店 生鮭魚3貫特價60元 ETtoday旅遊雲",
       "body_read": false,
       "body_note": "新聞索引摘要，尚未讀到原始條款",
-      "published_at": "2026-12-05T21:05:00+08:00",
-      "first_seen_at": "2026-12-07T08:05:39+08:00",
+      "published_at": "2026-12-06T10:33:00+08:00",
+      "first_seen_at": "2026-12-07T02:43:04+08:00",
       "checked_at": null,
       "tags": [
-        "其他"
+        "餐飲食品"
       ],
-      "category": "其他",
+      "category": "餐飲食品",
       "status": "candidate",
       "reasons": [
         "只取得標題或摘要，未讀到活動內文",
         "折扣幅度或免費條件未獲數字佐證",
-        "領取／購買方式未確認",
-        "品類尚未確認，暫不因陌生品牌直接排除"
+        "領取／購買方式未確認"
       ],
       "hurdles": [],
       "end_date": null,
@@ -20574,6 +20731,46 @@
       "deal_strength": "unknown"
     },
     {
+      "id": "c1c3006b75e61e39",
+      "source_key": "news_radar",
+      "source_name": "即時優惠雷達",
+      "source_type": "discovery",
+      "title": "400Hz超高更新率下放 KTC電競螢幕限時特價不到9千元 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxQdWk3TWxUVFdqRWVOMm1PQ0dNMXFDMlo4akMwOFVKeWtzSlp3TExJUmJzanF4LW9RNXRfRDhtUzh3OFB0eUpybkRYX0RoQTVXSUdWTGpsLU1Id1lZSXU2TG44c0JRUlFHa1lCR29ua184cGtYanNfVWJWZDhKYnhtNE44bU9BNWZqU19PVUdXNUV6YU1WdV9DSnpBbVRYSXc3Mkg5c2JTUzlZOTZuei1XNkdQMi1SM2pvSlhHQTV5Z1BZY3ZCTU5yaFlmeWJSTWFraGxIVWtpa09DWDZseVpFb0cxZndDTnJnOWNlUVdlYy10RDkzQk0zZ2FKdmhEdnB1T0lSbGRuYU9OYUxFbDN2ZTl0MmlRZ05mRUNjelhjT0Q0ZTZFRm5qSlpoRk1Ia0VhSjVIY3lETDVtX21FM1pGVE5lZGlpcXR3S29UOA?oc=5",
+      "brand": "即時優惠雷達",
+      "summary": "400Hz超高更新率下放 KTC電競螢幕限時特價不到9千元 Yahoo股市",
+      "benefit": "400Hz超高更新率下放 KTC電競螢幕限時特價不到9千元 Yahoo股市",
+      "eligibility": "內文未列明額外資格；不代表所有人都適用",
+      "steps": "內文未確認操作方式",
+      "limits": "庫存、名額與完整限制未確認",
+      "coupon_code": "",
+      "evidence": "400Hz超高更新率下放 KTC電競螢幕限時特價不到9千元 Yahoo股市",
+      "evidence_excerpt": "400Hz超高更新率下放 KTC電競螢幕限時特價不到9千元 Yahoo股市",
+      "body_read": false,
+      "body_note": "新聞索引摘要，尚未讀到原始條款",
+      "published_at": "2026-12-05T10:15:59+08:00",
+      "first_seen_at": "2026-12-05T15:40:23+08:00",
+      "checked_at": null,
+      "tags": [
+        "3C"
+      ],
+      "category": "3C",
+      "status": "candidate",
+      "reasons": [
+        "只取得標題或摘要，未讀到活動內文",
+        "折扣幅度或免費條件未獲數字佐證",
+        "領取／購買方式未確認",
+        "超過 72 小時未重新讀取，需重查"
+      ],
+      "hurdles": [],
+      "end_date": null,
+      "discount": null,
+      "discount_label": "折扣尚未確認",
+      "ease_label": "待確認",
+      "score": 0,
+      "deal_strength": "unknown"
+    },
+    {
       "id": "da43466a446a59ed",
       "source_key": "ptt",
       "source_name": "PTT 省錢板",
@@ -20593,7 +20790,7 @@
       "body_note": "",
       "published_at": "2026-12-05T07:46:09+08:00",
       "first_seen_at": "2026-12-05T08:05:30+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
+      "checked_at": "2026-12-08T18:53:59+08:00",
       "tags": [
         "餐飲食品"
       ],
@@ -20631,7 +20828,7 @@
       "body_note": "",
       "published_at": "2026-12-05T01:56:45+08:00",
       "first_seen_at": "2026-12-05T03:01:35+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
+      "checked_at": "2026-12-08T18:53:59+08:00",
       "tags": [
         "3C",
         "遊戲娛樂",
@@ -20647,47 +20844,6 @@
         "抽獎，不保證取得"
       ],
       "end_date": "2026-12-12",
-      "discount": null,
-      "discount_label": "折扣尚未確認",
-      "ease_label": "待確認",
-      "score": 0,
-      "deal_strength": "unknown"
-    },
-    {
-      "id": "e0c0fe8a0af68c98",
-      "source_key": "news_radar",
-      "source_name": "即時優惠雷達",
-      "source_type": "discovery",
-      "title": "2026好市多黑五》每日優惠商品、入場時間、黑鑽卡回饋一次看 - 商業周刊",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1vUC1uUzZJN0FXNEh1UGZpcmFYbUZhM3hSMWR4bjhiaThvbE95a0o4eEFTS0tGc2UwYnNydmxRRERrM2ozc1pzRUNrWExKcjM4b1gtSk9UTWpWdlpNdGlfQWpR?oc=5",
-      "brand": "即時優惠雷達",
-      "summary": "2026好市多黑五》每日優惠商品、入場時間、黑鑽卡回饋一次看 商業周刊",
-      "benefit": "2026好市多黑五》每日優惠商品、入場時間、黑鑽卡回饋一次看 商業周刊",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "2026好市多黑五》每日優惠商品、入場時間、黑鑽卡回饋一次看 商業周刊",
-      "evidence_excerpt": "2026好市多黑五》每日優惠商品、入場時間、黑鑽卡回饋一次看 商業周刊",
-      "body_read": false,
-      "body_note": "新聞索引摘要，尚未讀到原始條款",
-      "published_at": "2026-12-04T19:40:11+08:00",
-      "first_seen_at": "2026-12-03T08:05:31+08:00",
-      "checked_at": null,
-      "tags": [
-        "其他"
-      ],
-      "category": "其他",
-      "status": "candidate",
-      "reasons": [
-        "只取得標題或摘要，未讀到活動內文",
-        "折扣幅度或免費條件未獲數字佐證",
-        "領取／購買方式未確認",
-        "超過 72 小時未重新讀取，需重查",
-        "品類尚未確認，暫不因陌生品牌直接排除"
-      ],
-      "hurdles": [],
-      "end_date": null,
       "discount": null,
       "discount_label": "折扣尚未確認",
       "ease_label": "待確認",
@@ -20714,7 +20870,7 @@
       "body_note": "",
       "published_at": "2026-12-04T13:42:01+08:00",
       "first_seen_at": "2026-12-05T03:01:35+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
+      "checked_at": "2026-12-08T18:53:59+08:00",
       "tags": [
         "其他"
       ],
@@ -20793,7 +20949,7 @@
       "body_note": "",
       "published_at": "2026-12-04T10:36:26+08:00",
       "first_seen_at": "2026-12-05T03:01:35+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
+      "checked_at": "2026-12-08T18:53:59+08:00",
       "tags": [
         "其他"
       ],
@@ -20831,7 +20987,7 @@
       "body_note": "",
       "published_at": "2026-12-04T02:57:00+08:00",
       "first_seen_at": "2026-12-04T08:05:44+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
+      "checked_at": "2026-12-08T18:53:59+08:00",
       "tags": [
         "遊戲娛樂"
       ],
@@ -20869,7 +21025,7 @@
       "body_note": "",
       "published_at": "2026-12-04T02:52:22+08:00",
       "first_seen_at": "2026-12-04T08:05:44+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
+      "checked_at": "2026-12-08T18:53:59+08:00",
       "tags": [
         "3C",
         "遊戲娛樂"
@@ -20908,7 +21064,7 @@
       "body_note": "",
       "published_at": "2026-12-03T12:37:41+08:00",
       "first_seen_at": "2026-12-04T08:05:44+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
+      "checked_at": "2026-12-08T18:53:59+08:00",
       "tags": [
         "餐飲食品"
       ],
@@ -20945,7 +21101,7 @@
       "body_note": "",
       "published_at": "2026-12-02T19:27:23+08:00",
       "first_seen_at": "2026-12-03T05:30:56+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
+      "checked_at": "2026-12-08T18:53:59+08:00",
       "tags": [
         "其他"
       ],
@@ -20984,7 +21140,7 @@
       "body_note": "",
       "published_at": "2026-12-02T17:12:17+08:00",
       "first_seen_at": "2026-12-03T05:30:56+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
+      "checked_at": "2026-12-08T18:53:59+08:00",
       "tags": [
         "其他"
       ],
@@ -21023,7 +21179,7 @@
       "body_note": "",
       "published_at": "2026-12-02T16:30:43+08:00",
       "first_seen_at": "2026-12-03T05:30:56+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
+      "checked_at": "2026-12-08T18:53:59+08:00",
       "tags": [
         "其他"
       ],
@@ -21062,7 +21218,7 @@
       "body_note": "",
       "published_at": "2026-12-02T12:44:03+08:00",
       "first_seen_at": "2026-12-03T05:30:56+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
+      "checked_at": "2026-12-08T18:53:59+08:00",
       "tags": [
         "餐飲食品",
         "任務"
@@ -21100,7 +21256,7 @@
       "body_note": "",
       "published_at": "2026-12-02T10:07:45+08:00",
       "first_seen_at": "2026-12-03T05:30:56+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
+      "checked_at": "2026-12-08T18:53:59+08:00",
       "tags": [
         "餐飲食品"
       ],
@@ -21109,242 +21265,6 @@
       "reasons": [
         "折扣幅度或免費條件未獲數字佐證",
         "領取／購買方式未確認"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": null,
-      "discount_label": "折扣尚未確認",
-      "ease_label": "待確認",
-      "score": 0,
-      "deal_strength": "unknown"
-    },
-    {
-      "id": "5537a0d4fd5c4a0a",
-      "source_key": "ptt",
-      "source_name": "PTT 省錢板",
-      "source_type": "community",
-      "title": "寵物肉乾試吃 登記就送",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796117987.A.3A1.html",
-      "brand": "PTT 省錢板",
-      "summary": "Q:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬) A:沒關係 登記就送肉乾喔 數留言還有 先搶先贏 已經幫我家胖子領一份了 大家快喔 https://www.facebook.com/share/p/1ABh13g6qP/",
-      "benefit": "寵物肉乾試吃 登記就送",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "Q:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬)\nA:沒關係\n\n\n登記就送肉乾喔 數留言還有 先搶先贏\n\n已經幫我家胖子領一份了\n\n大家快喔\nhttps://www.facebook.com/share/p/1ABh13g6qP/",
-      "evidence_excerpt": "Q:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬) A:沒關係 登記就送肉乾喔 數留言還有 先搶先贏 已經幫我家胖子領一份了 大家快喔 https://www.facebook.com/share/p/1ABh13g6qP/",
-      "body_read": true,
-      "body_note": "",
-      "published_at": "2026-12-01T17:39:47+08:00",
-      "first_seen_at": "2026-12-02T00:00:13+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
-      "tags": [
-        "其他"
-      ],
-      "category": "其他",
-      "status": "candidate",
-      "reasons": [
-        "折扣幅度或免費條件未獲數字佐證",
-        "領取／購買方式未確認",
-        "品類尚未確認，暫不因陌生品牌直接排除"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": null,
-      "discount_label": "折扣尚未確認",
-      "ease_label": "待確認",
-      "score": 0,
-      "deal_strength": "unknown"
-    },
-    {
-      "id": "4fa2cf6c130f88ce",
-      "source_key": "ptt",
-      "source_name": "PTT 省錢板",
-      "source_type": "community",
-      "title": "line 逛逛領券7-11熱拿鐵9元",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796102552.A.123.html",
-      "brand": "PTT 省錢板",
-      "summary": "line 逛逛領券7-11熱拿鐵9元",
-      "benefit": "line 逛逛領券7-11熱拿鐵9元",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "",
-      "evidence_excerpt": "",
-      "body_read": false,
-      "body_note": "內文過短，尚未確認條款",
-      "published_at": "2026-12-01T13:22:32+08:00",
-      "first_seen_at": "2026-12-02T00:00:13+08:00",
-      "checked_at": null,
-      "tags": [
-        "餐飲食品"
-      ],
-      "category": "餐飲食品",
-      "status": "candidate",
-      "reasons": [
-        "只取得標題或摘要，未讀到活動內文",
-        "折扣幅度或免費條件未獲數字佐證",
-        "領取／購買方式未確認",
-        "超過 72 小時未重新讀取，需重查"
-      ],
-      "hurdles": [],
-      "end_date": null,
-      "discount": null,
-      "discount_label": "折扣尚未確認",
-      "ease_label": "待確認",
-      "score": 0,
-      "deal_strength": "unknown"
-    },
-    {
-      "id": "8768ba53d188c287",
-      "source_key": "ptt",
-      "source_name": "PTT 省錢板",
-      "source_type": "community",
-      "title": "line禮物12-10 (送友）",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796097865.A.E0B.html",
-      "brand": "PTT 省錢板",
-      "summary": "今天又看到line禮物多了張優惠券，12-10 不意外又是分眾，又要送好友了 一樣是置頂不用拉到底找，有就有沒就沒 https://i.imgur.com/3HFPpRB.jpeg 更新資訊、「逛逛」最低9元咖啡也來囉 請記得一次領 ----- Sent from JPTT on",
-      "benefit": "line禮物12-10 (送友）",
-      "eligibility": "不意外又是分眾，又要送好友了",
-      "steps": "內文未確認操作方式",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "今天又看到line禮物多了張優惠券，12-10\n\n\n不意外又是分眾，又要送好友了\n\n一樣是置頂不用拉到底找，有就有沒就沒\nhttps://i.imgur.com/3HFPpRB.jpeg\n更新資訊、「逛逛」最低9元咖啡也來囉 請記得一次領\n-----\nSent from JPTT on my iPhone\n",
-      "evidence_excerpt": "今天又看到line禮物多了張優惠券，12-10 不意外又是分眾，又要送好友了 一樣是置頂不用拉到底找，有就有沒就沒 https://i.imgur.com/3HFPpRB.jpeg 更新資訊、「逛逛」最低9元咖啡也來囉 請記得一次領 ----- Sent from JPTT on my iPhone",
-      "body_read": true,
-      "body_note": "",
-      "published_at": "2026-12-01T12:04:25+08:00",
-      "first_seen_at": "2026-12-02T00:00:13+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
-      "tags": [
-        "3C",
-        "餐飲食品"
-      ],
-      "category": "3C",
-      "status": "candidate",
-      "reasons": [
-        "折扣幅度或免費條件未獲數字佐證",
-        "領取／購買方式未確認"
-      ],
-      "hurdles": [
-        "指定受邀資格"
-      ],
-      "end_date": null,
-      "discount": null,
-      "discount_label": "折扣尚未確認",
-      "ease_label": "待確認",
-      "score": 0,
-      "deal_strength": "unknown"
-    },
-    {
-      "id": "7313afe9711e5cd9",
-      "source_key": "ptt",
-      "source_name": "PTT 省錢板",
-      "source_type": "community",
-      "title": "台新點1點 Richart Life 信貸專區 口貸多1點",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796095959.A.2F3.html",
-      "brand": "PTT 省錢板",
-      "summary": "Q:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬) A:客戶 https://i.meee.com.tw/d9Me4ya.jpg 首頁下面信貸專區裡 https://i.meee.com.tw/1PczAuD.jpg 12/1-3/31每月第一個「營業日」早",
-      "benefit": "台新點1點 Richart Life 信貸專區 口貸多1點",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "12/1-3/31每月第一個「營業日」早上10點開始領取",
-      "limits": "每月限量3萬名",
-      "coupon_code": "",
-      "evidence": "Q:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬)\nA:客戶\nhttps://i.meee.com.tw/d9Me4ya.jpg\n首頁下面信貸專區裡\nhttps://i.meee.com.tw/1PczAuD.jpg\n12/1-3/31每月第一個「營業日」早上10點開始領取\n每月限量3萬名",
-      "evidence_excerpt": "Q:文章作者與業者(提供優惠之廠商)之關係? (ex:發文是否收受報酬) A:客戶 https://i.meee.com.tw/d9Me4ya.jpg 首頁下面信貸專區裡 https://i.meee.com.tw/1PczAuD.jpg 12/1-3/31每月第一個「營業日」早上10點開始領取 每月限量3萬名",
-      "body_read": true,
-      "body_note": "",
-      "published_at": "2026-12-01T11:32:39+08:00",
-      "first_seen_at": "2026-12-02T00:00:13+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
-      "tags": [
-        "其他"
-      ],
-      "category": "其他",
-      "status": "candidate",
-      "reasons": [
-        "折扣幅度或免費條件未獲數字佐證",
-        "品類尚未確認，暫不因陌生品牌直接排除"
-      ],
-      "hurdles": [
-        "名額／登錄競爭"
-      ],
-      "end_date": null,
-      "discount": null,
-      "discount_label": "折扣尚未確認",
-      "ease_label": "待確認",
-      "score": 0,
-      "deal_strength": "unknown"
-    },
-    {
-      "id": "aef76c1f33c3d7fd",
-      "source_key": "ptt",
-      "source_name": "PTT 省錢板",
-      "source_type": "community",
-      "title": "中華電信會員12月生日禮",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796093173.A.3B5.html",
-      "brand": "PTT 省錢板",
-      "summary": "本活動提供符合資格之用戶於生日當月領取以下貴賓卡生日禮 貴賓卡生日禮40點(Hami Point) 每月限量8,000份，領完為止 壽星加碼！Uber Eats優惠券：本優惠券詳細使用規則，請於領取後參考優惠券注意事項。 活動連結 https://vip.cht.com.tw/y",
-      "benefit": "中華電信會員12月生日禮",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "本活動提供符合資格之用戶於生日當月領取以下貴賓卡生日禮",
-      "limits": "每月限量8,000份，領完為止",
-      "coupon_code": "",
-      "evidence": "本活動提供符合資格之用戶於生日當月領取以下貴賓卡生日禮\n\n貴賓卡生日禮40點(Hami Point) \n每月限量8,000份，領完為止\n\n壽星加碼！Uber Eats優惠券：本優惠券詳細使用規則，請於領取後參考優惠券注意事項。\n\n\n活動連結\nhttps://vip.cht.com.tw/your-gift-note/gm-birthday",
-      "evidence_excerpt": "本活動提供符合資格之用戶於生日當月領取以下貴賓卡生日禮 貴賓卡生日禮40點(Hami Point) 每月限量8,000份，領完為止 壽星加碼！Uber Eats優惠券：本優惠券詳細使用規則，請於領取後參考優惠券注意事項。 活動連結 https://vip.cht.com.tw/your-gift-note/gm-birthday",
-      "body_read": true,
-      "body_note": "",
-      "published_at": "2026-12-01T10:46:13+08:00",
-      "first_seen_at": "2026-12-02T00:00:13+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
-      "tags": [
-        "餐飲食品"
-      ],
-      "category": "餐飲食品",
-      "status": "candidate",
-      "reasons": [
-        "折扣幅度或免費條件未獲數字佐證"
-      ],
-      "hurdles": [
-        "特殊身分限定"
-      ],
-      "end_date": null,
-      "discount": null,
-      "discount_label": "折扣尚未確認",
-      "ease_label": "待確認",
-      "score": 0,
-      "deal_strength": "unknown"
-    },
-    {
-      "id": "0482f4a68ebb1ded",
-      "source_key": "ptt",
-      "source_name": "PTT 省錢板",
-      "source_type": "community",
-      "title": "LINE POINT 3+3+1",
-      "url": "https://www.ptt.cc/bbs/Lifeismoney/M.1796090641.A.FAF.html",
-      "brand": "PTT 省錢板",
-      "summary": "http://i.imgur.com/pjHNFSP.jpg http://i.imgur.com/9kROmic.jpg http://i.imgur.com/MLa6ZIs.jpg 蝦皮觀看頁面 x2 加入好友x1 共7點",
-      "benefit": "LINE POINT 3+3+1",
-      "eligibility": "內文未列明額外資格；不代表所有人都適用",
-      "steps": "加入好友x1",
-      "limits": "庫存、名額與完整限制未確認",
-      "coupon_code": "",
-      "evidence": "http://i.imgur.com/pjHNFSP.jpg\nhttp://i.imgur.com/9kROmic.jpg\nhttp://i.imgur.com/MLa6ZIs.jpg\n蝦皮觀看頁面 x2\n\n加入好友x1\n\n共7點\n",
-      "evidence_excerpt": "http://i.imgur.com/pjHNFSP.jpg http://i.imgur.com/9kROmic.jpg http://i.imgur.com/MLa6ZIs.jpg 蝦皮觀看頁面 x2 加入好友x1 共7點",
-      "body_read": true,
-      "body_note": "",
-      "published_at": "2026-12-01T10:04:01+08:00",
-      "first_seen_at": "2026-12-02T00:00:13+08:00",
-      "checked_at": "2026-12-08T08:05:31+08:00",
-      "tags": [
-        "任務"
-      ],
-      "category": "任務",
-      "status": "candidate",
-      "reasons": [
-        "折扣幅度或免費條件未獲數字佐證"
       ],
       "hurdles": [],
       "end_date": null,
